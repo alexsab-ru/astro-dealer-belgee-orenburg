@@ -1,6 +1,34 @@
 <?xml version='1.0' encoding='utf-8'?>
 <data>
   <cars><car>
+			<unique_id>2bcf138b6d6d198a2308eaab15f72e70</unique_id>
+			<mark_id>Belgee</mark_id>
+			<folder_id>X50+</folder_id>
+			<modification_id>1.5 AMT (147 л.с.)</modification_id>
+			<complectation_name>Актив</complectation_name>
+			<body_type>Внедорожник</body_type>
+			<wheel>левый</wheel>
+			<color>Серебряный</color>
+			<metallic>да</metallic>
+			<availability>в наличии</availability>
+			<custom>растаможен</custom>
+			<run>5</run>
+			<year>2026</year>
+			<price>2319990</price>
+			<credit_discount>100000</credit_discount>
+			<insurance_discount>0</insurance_discount>
+			<tradein_discount>100000</tradein_discount>
+			<optional_discount>0</optional_discount>
+			<max_discount>369599</max_discount>
+			<currency>RUR</currency>
+			<vin>Y4K86C2Z1TB953259</vin>
+			<description />
+			<images />
+			<multiposting>
+				<classifieds>autoru,avito</classifieds>
+			</multiposting>
+		<url>https://belgee-orenburg.ru/cars/belgee-x50-plus-15-amt-147-hp-active-4wd-silver-2026/</url></car>
+		<car>
 			<unique_id>fec23f67731f178cc3ee94cf28018a21</unique_id>
 			<mark_id>Belgee</mark_id>
 			<folder_id>X50+</folder_id>
@@ -15,15 +43,51 @@
 			<run>8</run>
 			<year>2026</year>
 			<price>2699990</price>
-			<credit_discount>0</credit_discount>
+			<credit_discount>100000</credit_discount>
 			<insurance_discount>0</insurance_discount>
 			<tradein_discount>100000</tradein_discount>
 			<optional_discount>0</optional_discount>
-			<max_discount>429990</max_discount>
+			<max_discount>399999</max_discount>
 			<currency>RUR</currency>
 			<vin>Y4K8622Z0TB948550</vin>
 			<description />
-			<images />
+			<images>
+				<image>https://photo.toyotasever.ru/Y4K8622Z0TB948550/62efb3ab8ac4ebf4d58002918769f111.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K8622Z0TB948550/29c4e6a54b4fe68c9cac14b0dd5756ff.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K8622Z0TB948550/d27152724396e8951d378336fe26be2c.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K8622Z0TB948550/fa940386824d960d1d6f2b7ef6c94a43.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K8622Z0TB948550/f1fe2455f77c2bb09db7dc8e16f3d37d.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K8622Z0TB948550/27520c005abed6c79374b7657b3cf35a.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K8622Z0TB948550/b90fd5762ebd1c5b28a70e763c2a39a6.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K8622Z0TB948550/ae79038e8223acca425b0d92747e0784.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K8622Z0TB948550/25187db4006afc2245d6d0799ca44e50.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K8622Z0TB948550/95de6e2f272803f2593a77f302b2d9fb.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K8622Z0TB948550/87f04674cca3a6ea77be8a5971a9e163.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K8622Z0TB948550/ce70bec1c6ba88e7e70099df4eb578d3.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K8622Z0TB948550/41a49a6d583844f6fa4e1fc26f5af86b.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K8622Z0TB948550/6b61c8ad18d4c1eeb8c1891026d4f792.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K8622Z0TB948550/3e0f33bd87abf8bb7cc0dec25716916a.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K8622Z0TB948550/d7ac0f98f6fff2ae48d730b564adc3a9.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K8622Z0TB948550/90dfee1c3880618e030fe92210d63900.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K8622Z0TB948550/e4be6735c5b4ec316bd67537429a172c.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K8622Z0TB948550/c2773eb420c1638b4f34f8db6386f75f.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K8622Z0TB948550/33b6027a989849ecae184b288b52d8a6.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K8622Z0TB948550/1a4119caba12f09939cea244408b0c74.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K8622Z0TB948550/c9bf6a604281e179c3e3418a6552e82b.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K8622Z0TB948550/393bdf0373852209f35f010f1c43ec5c.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K8622Z0TB948550/b6f6e2cf069a710b9fafaf159414f8b2.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K8622Z0TB948550/ff40d002d10d72b087e3f554057f2443.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K8622Z0TB948550/c38aad569cb026ed525e9b46c91e7843.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K8622Z0TB948550/e5e3f11751a65ba0425f53674fb4ea61.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K8622Z0TB948550/6b2ddc154d3745cf022330578468fbd6.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K8622Z0TB948550/573c42db780e4711955a8ee6aa61dab3.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K8622Z0TB948550/a259b4e926b5f913e96683cffad989bf.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K8622Z0TB948550/da2881181f8c88ad4252850a41ab69f1.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K8622Z0TB948550/2fbb53520c72caf33223d8202cf782d4.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K8622Z0TB948550/4d01834f90c025a99d62e62708c6929c.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K8622Z0TB948550/e2a2dde304678ac3fe6e2463db766ef7.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K8622Z0TB948550/f39a496b709b7ec29c81e26d6c10d579.jpeg</image>
+			</images>
 			<multiposting>
 				<classifieds>autoru,avito</classifieds>
 			</multiposting>
@@ -43,15 +107,51 @@
 			<run>7</run>
 			<year>2026</year>
 			<price>2699990</price>
-			<credit_discount>0</credit_discount>
+			<credit_discount>100000</credit_discount>
 			<insurance_discount>0</insurance_discount>
 			<tradein_discount>100000</tradein_discount>
 			<optional_discount>0</optional_discount>
-			<max_discount>429990</max_discount>
+			<max_discount>399999</max_discount>
 			<currency>RUR</currency>
 			<vin>Y4K8622Z1TB947875</vin>
 			<description />
-			<images />
+			<images>
+				<image>https://photo.toyotasever.ru/Y4K8622Z1TB947875/d6c0180d7671f62786fc480d43821a76.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K8622Z1TB947875/91ea9623967dbebb8dab9ec405dd6402.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K8622Z1TB947875/ebacf8093a267d313b0d5233d7c21315.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K8622Z1TB947875/41cc18daf1e79affa44e072ca1ac4359.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K8622Z1TB947875/f76efdc7afc165dd0a8803931077d4ee.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K8622Z1TB947875/ec9aa59977cc8ba83c6a64aebb63ce6a.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K8622Z1TB947875/773e8981c0cfe31689eb604066e10cef.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K8622Z1TB947875/2e20207e168fbb2946269fdf7f3f52cc.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K8622Z1TB947875/14cb74f04e08abeed522216a7d62b3bd.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K8622Z1TB947875/9df3baa97d834991a45400ffff8230a0.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K8622Z1TB947875/ced15a069a080566855c72848b217253.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K8622Z1TB947875/0cec19aacc11320c981f4c74e45bdc38.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K8622Z1TB947875/3134165af8e022b8029b35e5c56a4b07.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K8622Z1TB947875/350ba1502d25441c4cc11fd7b39071ab.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K8622Z1TB947875/e7b4493149d8a1e8662ffb9c7a226b0d.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K8622Z1TB947875/264c3093dc24022d4c0302715c73f395.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K8622Z1TB947875/eb347dcd078a083f5ef6a1b956e785c7.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K8622Z1TB947875/49ab2b38581f6139670b4c60bf5b265d.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K8622Z1TB947875/6695ddd61d297bc76b001e77da53eafe.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K8622Z1TB947875/1aee53cd9066b1e974a43dac2d582dc8.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K8622Z1TB947875/af65d6d05be404a45d016e3fdb8e31eb.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K8622Z1TB947875/dd3df9210abb7c11c66080b0aca6b4cc.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K8622Z1TB947875/6eace021b313453da1a454010f04ed6c.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K8622Z1TB947875/ec17a719b5f148bcdf981c583bfff2b6.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K8622Z1TB947875/fc5841a8d8a681971a431a434280e2f3.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K8622Z1TB947875/59b1599713c18f5b1cc2eb4cbf4c4430.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K8622Z1TB947875/73bb30f59551ca010445d3127da7d27a.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K8622Z1TB947875/efd6bc33f33f979b11669e70d4756f83.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K8622Z1TB947875/087aa3209a32f986ad07607b11ce97dc.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K8622Z1TB947875/1f1fe3e5fa1e433211ddf69e7b91e445.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K8622Z1TB947875/f89f4609b239fade2a6aed39c9db7bf4.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K8622Z1TB947875/b0aba7a0f0184a9dbdc760c9764ca0fc.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K8622Z1TB947875/fb9bbb91b41c5aeb8580b2adfd671435.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K8622Z1TB947875/cdec09970c429746ea1220103e77ce09.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K8622Z1TB947875/95ea19203012807fd96f835840e76b24.jpeg</image>
+			</images>
 			<multiposting>
 				<classifieds>autoru,avito</classifieds>
 			</multiposting>
@@ -71,15 +171,51 @@
 			<run>7</run>
 			<year>2026</year>
 			<price>2699990</price>
-			<credit_discount>0</credit_discount>
+			<credit_discount>100000</credit_discount>
 			<insurance_discount>0</insurance_discount>
 			<tradein_discount>100000</tradein_discount>
 			<optional_discount>0</optional_discount>
-			<max_discount>429990</max_discount>
+			<max_discount>399999</max_discount>
 			<currency>RUR</currency>
 			<vin>Y4K86C2Z5TB950249</vin>
 			<description />
-			<images />
+			<images>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z5TB950249/4c2ad4bc21b3b17708dd2b55a71e3d49.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z5TB950249/211262b5c40474eb1b370b55431d4496.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z5TB950249/eb2ba2057af4228786359a17a73459dc.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z5TB950249/2456f3b0e3e64fe76fde9bc34f79fa93.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z5TB950249/2ed3fce075a96c805dda65185ce3582d.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z5TB950249/d40f3c4653c3ab864a456a4cf2d68e72.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z5TB950249/5b60c91f7a921a08e3fce6932eaf2221.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z5TB950249/7eaf55b22e5bbfe0abd683cbec11a959.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z5TB950249/2f6cdfe437f1fe217421461a9b2cd5c4.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z5TB950249/da8d4c2d57575d4d336a6dfb8b4f929b.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z5TB950249/a33d12ba525c1c8d67c396fcc251fc52.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z5TB950249/1c3e3112bc0435e39df277fe25a80b86.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z5TB950249/3beabd361b1847f7afd172469631afb8.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z5TB950249/159c041b8158bcaaf7673ecebc2684f5.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z5TB950249/832e748aa89a8aebad9b0416fad169a4.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z5TB950249/a07d43adb2ed00703e2f1eae675c72df.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z5TB950249/0a2fff1877116502ddeba8447a124347.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z5TB950249/dafc6d3e654ff59e00ab63244b72167e.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z5TB950249/063eb747c694595505a24c05ae706a32.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z5TB950249/c5b0e0820d58ebb2ea6fdde157718d3d.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z5TB950249/c9d64019d121b66b82edc12a8561b0bd.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z5TB950249/4e5b3983ad5515041079bb9fc68385e9.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z5TB950249/e231f6a41d92e77196623da098752006.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z5TB950249/56b2a987c2bd58f04656f35e8d284136.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z5TB950249/9ab3a47fd6121642fbdc150d7758b72b.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z5TB950249/7741bb55d6a68a945da246c1fd5b75ed.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z5TB950249/ef5d5d84fac81989c3583c4975a7ebca.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z5TB950249/3a9a6f4a61e10c4d8b7c71f7273faed7.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z5TB950249/4dbc0713ae7afef32cdd1e6f196fe057.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z5TB950249/093692d6e65187985208cfcac70b751d.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z5TB950249/5c80f3cd972dc8fdcd9f5392a43f389a.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z5TB950249/5b76745cf034de7c266080cabf70b68f.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z5TB950249/5de629866ce0c751740c0773c5907021.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z5TB950249/4ded323ec613a90e1c274c4c6585c0b5.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z5TB950249/45852bc584d81d010a06bc5331754d47.jpeg</image>
+			</images>
 			<multiposting>
 				<classifieds>autoru,avito</classifieds>
 			</multiposting>
@@ -96,18 +232,54 @@
 			<metallic>да</metallic>
 			<availability>в наличии</availability>
 			<custom>растаможен</custom>
-			<run>6</run>
+			<run>7</run>
 			<year>2026</year>
 			<price>2699990</price>
-			<credit_discount>0</credit_discount>
+			<credit_discount>100000</credit_discount>
 			<insurance_discount>0</insurance_discount>
 			<tradein_discount>100000</tradein_discount>
 			<optional_discount>0</optional_discount>
-			<max_discount>429990</max_discount>
+			<max_discount>399999</max_discount>
 			<currency>RUR</currency>
 			<vin>Y4K86C2Z0TB951339</vin>
 			<description />
-			<images />
+			<images>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z0TB951339/c12ff5c8b7e0ebbf8b4f7c718d38917d.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z0TB951339/0e26f66ba0c4743e8fe01f9856db040d.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z0TB951339/d939d461f1ee5a517fa40d99fd6c362f.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z0TB951339/1a2a9b3ab1206dedb5e5748a675db0c9.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z0TB951339/1866ac1bc1ccc0fd9ed8b2d69846c280.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z0TB951339/c9722413b253d2db5be33054d87b0195.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z0TB951339/cb759bf3b6611fa04fbdacab09ba336d.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z0TB951339/53cdb3c2e1411def4217e40da95577e5.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z0TB951339/c949af3512764fd5f402ea1f1098c27e.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z0TB951339/fcb38ab5573bda1543861c33bd2fd21d.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z0TB951339/45ce8cf8b4c1f6cb213b85544f5e8a7c.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z0TB951339/0bd7b9862fe13e8836672d0f6ab8f3e6.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z0TB951339/653f1b8885e9f683508bf859218515bd.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z0TB951339/b8f2b3be9732c50b97c20c20384d374f.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z0TB951339/71eebc13405ecad3498e3f252a79b27e.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z0TB951339/8ad095cd859a282fc33e015196a8e3ba.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z0TB951339/ed56638cbca47dc0bfcb45d81c5c334e.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z0TB951339/616ede2f6de7a89436c7cb8ded2461fd.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z0TB951339/84c8d67687f54224fbc45717d6e1da83.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z0TB951339/16e5dd371614e0e394c985df3088ecaa.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z0TB951339/9e064c018df1792d1ae15d1fec5d7be5.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z0TB951339/7f589806cc1632186adc314cbfd141d4.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z0TB951339/6b8668a26191970ce60b2dcf2b025683.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z0TB951339/b8c26a9e2791eed477ee80f99ea6055e.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z0TB951339/1db8af412104ecb4d17171587a467351.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z0TB951339/6034b74d093643ee89b783af9f17fb98.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z0TB951339/988d20ae4b1f6d7b562ee88ebc86055f.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z0TB951339/9f7ac5c9f6cf350224873cc8d2067646.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z0TB951339/5a4861571d1b3305f6f85c304a553448.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z0TB951339/ddb835dcac00883bff41bd618e89c4b3.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z0TB951339/e348e6ea9e2fbc40820e78fab0ed4e53.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z0TB951339/6e612625115336fdbe90413f95bde96f.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z0TB951339/e60b85e6b152e234a8552a15eaf2fe3d.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z0TB951339/73dde188e8b274ab1cc2132be07b7c58.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z0TB951339/0e3daa1c202cf8ed46c549fc1b80a496.jpeg</image>
+			</images>
 			<multiposting>
 				<classifieds>autoru,avito</classifieds>
 			</multiposting>
@@ -127,15 +299,50 @@
 			<run>7</run>
 			<year>2026</year>
 			<price>2699990</price>
-			<credit_discount>0</credit_discount>
+			<credit_discount>100000</credit_discount>
 			<insurance_discount>0</insurance_discount>
 			<tradein_discount>100000</tradein_discount>
 			<optional_discount>0</optional_discount>
-			<max_discount>429990</max_discount>
+			<max_discount>399999</max_discount>
 			<currency>RUR</currency>
 			<vin>Y4K8622Z5TB947989</vin>
 			<description />
-			<images />
+			<images>
+				<image>https://photo.toyotasever.ru/Y4K8622Z5TB947989/c34658e47335e53eedbeb740d4ee9b11.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K8622Z5TB947989/191926803cdd287eaf5af0cbdd9146fe.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K8622Z5TB947989/20c5eb267bc8aff4735f49cf713ed9f7.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K8622Z5TB947989/47b693ad551ded8f92952694af59e002.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K8622Z5TB947989/9d45c9dc8e08aa689cecceb48931a313.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K8622Z5TB947989/0d97378225b967519776d915e3e8accb.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K8622Z5TB947989/532d5889468f7846e41dd7265fee5e63.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K8622Z5TB947989/c9a50a0930f8c1230cc59010facc7654.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K8622Z5TB947989/2f692d23a94b5e3e141fd7d6d72eb259.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K8622Z5TB947989/a9de2eec42427f125d9920b0686cfa5f.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K8622Z5TB947989/73b47114f96acb6a173ac5c51cfb649b.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K8622Z5TB947989/a545038516a62ac753c76291eb1e3693.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K8622Z5TB947989/ebc602020fb80a61e61a9e5d642709ca.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K8622Z5TB947989/337fa971e94aabf0b57c7d64c82d34d0.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K8622Z5TB947989/4ec355679ca83cab1676c56f66c8ace0.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K8622Z5TB947989/0774e2450b5b5da3290dcd710d89a8bc.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K8622Z5TB947989/df21fe236fe52af1af26ded727af99af.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K8622Z5TB947989/8f03e9f99c334f447fba22ef85212336.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K8622Z5TB947989/92957e7c95982ba4da159e8f3b99f352.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K8622Z5TB947989/4732067677fdd4b930e8f0b08ef55ffc.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K8622Z5TB947989/a8de6aa2b4977955cb4a9e910d5f711b.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K8622Z5TB947989/c3630ba733cf9c8aab483759c68a4357.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K8622Z5TB947989/6a83c367064c38dbb654a95a9fca8dfc.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K8622Z5TB947989/26461c2659d0657f0a53fe707ce6792b.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K8622Z5TB947989/0cd7f59aec89d7a2d56317b2b0a974cd.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K8622Z5TB947989/ce3c26bce52e2f285a39541ccd40d47c.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K8622Z5TB947989/e12e0b5241b801493a268c6d0a2d1cde.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K8622Z5TB947989/54e84f2a702ca93d504f8e7e2b7c59ba.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K8622Z5TB947989/0fabd207aa024f047f35383241b8ca48.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K8622Z5TB947989/628a0b1d067805f0324ae3a5862c2ece.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K8622Z5TB947989/0e249e6289f75f64cf0179406d62a917.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K8622Z5TB947989/bdcf21c63a27a499fbc5a1bbe574876f.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K8622Z5TB947989/994de67fe20ba57e85c2cec6fe08b576.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K8622Z5TB947989/7505dc7b6765819f7f787cf2ccc74225.jpeg</image>
+			</images>
 			<multiposting>
 				<classifieds>autoru,avito</classifieds>
 			</multiposting>
@@ -155,15 +362,50 @@
 			<run>7</run>
 			<year>2026</year>
 			<price>2699990</price>
-			<credit_discount>0</credit_discount>
+			<credit_discount>100000</credit_discount>
 			<insurance_discount>0</insurance_discount>
 			<tradein_discount>100000</tradein_discount>
 			<optional_discount>0</optional_discount>
-			<max_discount>429990</max_discount>
+			<max_discount>399999</max_discount>
 			<currency>RUR</currency>
 			<vin>Y4K86C2Z4TB951246</vin>
 			<description />
-			<images />
+			<images>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z4TB951246/ad7fe4691518efa27ec895ac9942f0e5.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z4TB951246/b780f819f2fedc28df10d316f155e3fe.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z4TB951246/d4d8916f83a2ee220a9d3754ce9dd62f.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z4TB951246/6318811c62d2a29fc1ad3cdba788246a.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z4TB951246/c3dd345bc1d55baa8bdbcfc8eddf721b.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z4TB951246/a3d684535872c5ce72a4df81f5beafd1.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z4TB951246/f7e4d498f94e95386ab15a6e1c733d77.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z4TB951246/5e6728d1deaeb138c4a235c4a3510092.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z4TB951246/7279bf22a44cca72711ba50653f48ecc.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z4TB951246/374a5cb9636e48ccc42de5fe433c6d31.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z4TB951246/0b225ff705ec4aa803c72a1c9930de48.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z4TB951246/0b0831086b86dae8243ade007f00feef.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z4TB951246/2c78c2dd51fdd049b4efae055f38d145.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z4TB951246/2ecc3e16447a0d84a97e084b97175ccc.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z4TB951246/74dd197fc3e5f5c80d8bf7b92f641871.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z4TB951246/0985d60569ce595a427780fc520987f9.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z4TB951246/9dbf5735a3ba9d2d68986df45f30e4f2.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z4TB951246/7353d358782790c455f0818aa1bbc27f.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z4TB951246/339342746f86076a4cd76d1b58720d51.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z4TB951246/68ec8155dc8d4141197544fa449c4d49.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z4TB951246/a68bfa2dc00677f311839f7b4d390334.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z4TB951246/6e52fcf00e40d7016c4ba398b5419a5e.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z4TB951246/515e5744c261129218be3a1919355884.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z4TB951246/c0e6017b5b7ae69b60c4ec96fe97f495.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z4TB951246/4d0bcc4831e1ec94aa40f2135aa3f48c.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z4TB951246/5a8103116c8771143864064f96c4b73d.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z4TB951246/c730c9f103b029ee0becf744e292bb9b.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z4TB951246/ae07e75dc758a3a0c78cc2bf10c82d22.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z4TB951246/f016aacdb676cca39dae7351e8492d16.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z4TB951246/e134d6cfb06b2a86f1569fe8446a2841.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z4TB951246/65dd0e656e715a1da27545d6cbd87820.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z4TB951246/64b5bbf195d94a861dd63038a8192113.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z4TB951246/3ef57d7f9b57c7b3fe095b5ce321cdbd.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z4TB951246/40bedc707396c00dc20369b449a5cab4.jpeg</image>
+			</images>
 			<multiposting>
 				<classifieds>autoru,avito</classifieds>
 			</multiposting>
@@ -180,18 +422,53 @@
 			<metallic>да</metallic>
 			<availability>в наличии</availability>
 			<custom>растаможен</custom>
-			<run>6</run>
+			<run>7</run>
 			<year>2026</year>
 			<price>2699990</price>
-			<credit_discount>0</credit_discount>
+			<credit_discount>100000</credit_discount>
 			<insurance_discount>0</insurance_discount>
 			<tradein_discount>100000</tradein_discount>
 			<optional_discount>0</optional_discount>
-			<max_discount>429990</max_discount>
+			<max_discount>399999</max_discount>
 			<currency>RUR</currency>
 			<vin>Y4K86C2Z6TB950308</vin>
 			<description />
-			<images />
+			<images>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z6TB950308/9aff62412c29e0a22944bf8c0ec904d8.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z6TB950308/bd51533e07bac8b522bbd4668a4d9e64.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z6TB950308/8f56097ad10b67f4e61b5c5f6c6766cd.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z6TB950308/07894eac8e0052defae2801e4d78ac2d.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z6TB950308/e1efd4add13892cb4e05bcf0f5dafcd6.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z6TB950308/a29a0266af15304684c2c8548a5ddf18.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z6TB950308/7f01a85d74f06b1110c2144e2722622b.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z6TB950308/56ba052639f97e6fdaf6b94ceb61cc6d.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z6TB950308/90304d62ce73ff5ba18394974ae9e3f1.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z6TB950308/d799453661a726895ff6b6e2707c4cb5.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z6TB950308/53eb46878f9e202aa8c37f20e423b431.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z6TB950308/a31359290e9d02a5a32798cc60a5698d.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z6TB950308/38acd88d1d1eed8d5c8d00126b842226.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z6TB950308/13e2402f98fce326accbfebe8bbdd744.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z6TB950308/06e54b1825bcaf8e0c159f30dc659568.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z6TB950308/2d89d6a935fa206321601caa0bf31047.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z6TB950308/653dd4c44ae3a363291f21d5905e430b.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z6TB950308/48f87642a31ee78d6d1a7555f7a770d8.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z6TB950308/0229a6e3e68a0a6da333e161a0939b4a.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z6TB950308/0bf776a75cb3a0825aee4e8a92f6f76f.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z6TB950308/33e8b79836603d535f7107f63046363d.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z6TB950308/7f3d4a496c368715dd53a95d28c916e6.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z6TB950308/b1a92ba0e390add792d7e89eda9359f5.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z6TB950308/1667528d5e1c71818e704d35d1429bc8.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z6TB950308/8509c8751224363a074bcd1e068bbee7.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z6TB950308/66b4953505c3ddba7ed7b3237b1b1d95.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z6TB950308/9eacaf931400dbb3e7ae5e3640dcb02d.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z6TB950308/1a9b7974a7d6359189c3c3512b0b55b1.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z6TB950308/dde985fc13df7ffcc6d0088ca12ccfcc.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z6TB950308/df3503321279a9f81a324e9795c6c743.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z6TB950308/2942a82f4f965e000bb6133c58d42b32.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z6TB950308/50d99c1ec321d05fae04868199f4dce8.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z6TB950308/4a55ca68d19d855fbe49568e64b6a373.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z6TB950308/f5223dc5d3eb4a1fde1cf663d2dba2d8.jpeg</image>
+			</images>
 			<multiposting>
 				<classifieds>autoru,avito</classifieds>
 			</multiposting>
@@ -208,22 +485,362 @@
 			<metallic>да</metallic>
 			<availability>в наличии</availability>
 			<custom>растаможен</custom>
-			<run>6</run>
+			<run>7</run>
 			<year>2026</year>
 			<price>2699990</price>
-			<credit_discount>0</credit_discount>
+			<credit_discount>100000</credit_discount>
 			<insurance_discount>0</insurance_discount>
 			<tradein_discount>100000</tradein_discount>
 			<optional_discount>0</optional_discount>
-			<max_discount>429990</max_discount>
+			<max_discount>399999</max_discount>
 			<currency>RUR</currency>
 			<vin>Y4K86C2Z2TB950368</vin>
 			<description />
-			<images />
+			<images>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z2TB950368/649e80035638142b664455a00a6164c9.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z2TB950368/f74e6f926143f63236be4f82c4d0b2b7.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z2TB950368/a05ac7dec76a29428081ea2968c80b3a.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z2TB950368/00b01805291793992ddedd16cfef5073.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z2TB950368/6eb9c7621b071191b9d430431d6eea11.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z2TB950368/dee5e6eb9886d646f81d50502f3bc6e0.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z2TB950368/759fee314bcd5b0a8b87f88e24589eb1.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z2TB950368/a42be0e85862545151f441000cb5454a.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z2TB950368/f6bfe38e78a76c48ec5b25c3a7bf7c37.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z2TB950368/f284b69710395fbb622adf7052700a9e.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z2TB950368/70cabdf38d30b962b6f003c84c7866e0.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z2TB950368/850f111a874528b163d7936d975083de.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z2TB950368/ed9bec8aeee6c80d71ca51fc40f9fa22.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z2TB950368/5c63c89926f17597a2174399a6d8448a.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z2TB950368/118b4b52ddac06fc8c32b0c154a9b225.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z2TB950368/dd9d1f5817d2987349fc81ebcc8d0250.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z2TB950368/179d305ef79605c8d031aad4623b661d.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z2TB950368/d94ee080d1252814cccfb4a9f33d48a5.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z2TB950368/cdaaee9a908bc22290a5c8222685e17e.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z2TB950368/d4f26dab0dcea9f2a152edb75efe5b8c.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z2TB950368/9dd5bbb7eaeafa2a1726a4764ec9f54d.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z2TB950368/d950ef3e563cc1e41fc8f56ebed14cd5.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z2TB950368/ab47bb6db03112c04fb01370518674ba.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z2TB950368/c80219ae83a3a49ae6ce41f1ce2efc48.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z2TB950368/5f389d55ce5f2fb12dead33df5df268d.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z2TB950368/bdec02e4d491602e6d7d3eb540661740.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z2TB950368/762f943c5ab0b8dcb7b9f9e7abb50bb8.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z2TB950368/e98f0cd25dbe0d88dfd479671dee13c2.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z2TB950368/3316ef2ca49085e26f67e7f25a392c95.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z2TB950368/3f1ccc349c7dba72a5d2f5b1174804b2.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z2TB950368/ad841c4d5334687cbbdc45a092627292.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z2TB950368/85df0b8c65c7afd84725bbf995a7263d.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z2TB950368/337078d874125cbf895c72783ae21ef1.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z2TB950368/91f699709552e815a6a6deb4c777dda2.jpeg</image>
+			</images>
 			<multiposting>
 				<classifieds>autoru,avito</classifieds>
 			</multiposting>
 		<url>https://belgee-orenburg.ru/cars/belgee-x50-plus-15-amt-147-hp-prestige-grey-2026/</url></car>
+		<car>
+			<unique_id>b2410bddba4e80dee0378fd0f7ccd19b</unique_id>
+			<mark_id>Belgee</mark_id>
+			<folder_id>X50+</folder_id>
+			<modification_id>1.5 AMT (147 л.с.)</modification_id>
+			<complectation_name>Престиж</complectation_name>
+			<body_type>Внедорожник</body_type>
+			<wheel>левый</wheel>
+			<color>Серый</color>
+			<metallic>да</metallic>
+			<availability>в наличии</availability>
+			<custom>растаможен</custom>
+			<run>5</run>
+			<year>2026</year>
+			<price>2699990</price>
+			<credit_discount>100000</credit_discount>
+			<insurance_discount>0</insurance_discount>
+			<tradein_discount>100000</tradein_discount>
+			<optional_discount>0</optional_discount>
+			<max_discount>399999</max_discount>
+			<currency>RUR</currency>
+			<vin>Y4K86C2ZXTB950330</vin>
+			<description />
+			<images>
+				<image>https://photo.toyotasever.ru/Y4K86C2ZXTB950330/0cb8758b16a993d279c6bd1adefc1132.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2ZXTB950330/27ad9750119d3b2e7655ed9cb7379d55.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2ZXTB950330/909046fb6a0dfdd3c899323f4682f621.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2ZXTB950330/d006d4479b7ef5f1d1cb3a48953afb01.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2ZXTB950330/42ecd34fb457dd0f03871589a2ec9035.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2ZXTB950330/cb87d350193fb7374bfa59b7756761e7.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2ZXTB950330/66b407a6adab343cf617cd21558ddac5.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2ZXTB950330/b51b88d98f73b31a7ea3a9bf15951134.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2ZXTB950330/04664d32d65c045261cbc0bafdb7fea5.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2ZXTB950330/b315b7c3500affcd5aa6800bf9b1489a.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2ZXTB950330/8b68dfa4545f3dcb6a8281ffd505613c.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2ZXTB950330/3f3dae5bb1d56864d8c919831536bea5.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2ZXTB950330/75a2b835f88cac85c6be047b248daaf0.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2ZXTB950330/0589b36a70df72733b34de02f15e2764.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2ZXTB950330/c7a3706e2c438e3b28efce43623812ee.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2ZXTB950330/30fa753597aadbefb6f3cfb9c04caba5.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2ZXTB950330/2352c03f7f974cc22d3b1a9fd10aa422.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2ZXTB950330/e7ff603121fb23b99733a5fecec746c1.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2ZXTB950330/eb5b997d9cbe0735b96a67bca682f27f.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2ZXTB950330/4c263576834e4848929575db321842f8.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2ZXTB950330/94d78f10e42a0ba7e529f52ffdd65084.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2ZXTB950330/ca50269f5f85dc8f1600d75bf35b1d55.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2ZXTB950330/073766d91e25177428dbd389ee006def.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2ZXTB950330/2e0ad9b6029631894fdc5b0672802106.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2ZXTB950330/c4ff39cccae8de39b4d198985d9c98c4.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2ZXTB950330/b5e96b5ab4ce184b17d96692cd593695.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2ZXTB950330/39554db3109ba869c4fe48853eabc9fc.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2ZXTB950330/f636c6dd819762af3b69b564b0b92303.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2ZXTB950330/168f016184d30b42b48589195acea03e.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2ZXTB950330/70834e283b46aa6ab49b9fdf6a578176.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2ZXTB950330/1b1f6541da25c0cd5ae224f0d1b9ca6a.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2ZXTB950330/9d096fd2468359ed0002136d0b98299f.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2ZXTB950330/ea219987ab1a720631d78f7577811cea.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2ZXTB950330/6e4d465c40acd576e7d00f58033efba2.jpeg</image>
+			</images>
+			<multiposting>
+				<classifieds>autoru,avito</classifieds>
+			</multiposting>
+		<url>https://belgee-orenburg.ru/cars/belgee-x50-plus-15-amt-147-hp-prestige-grey-2026/</url></car>
+		<car>
+			<unique_id>666b1d3a8d92b5ec1ab30390e0ae05b6</unique_id>
+			<mark_id>Belgee</mark_id>
+			<folder_id>X50+</folder_id>
+			<modification_id>1.5 AMT (147 л.с.)</modification_id>
+			<complectation_name>Престиж</complectation_name>
+			<body_type>Внедорожник</body_type>
+			<wheel>левый</wheel>
+			<color>Серый</color>
+			<metallic>да</metallic>
+			<availability>в наличии</availability>
+			<custom>растаможен</custom>
+			<run>5</run>
+			<year>2026</year>
+			<price>2699990</price>
+			<credit_discount>100000</credit_discount>
+			<insurance_discount>0</insurance_discount>
+			<tradein_discount>100000</tradein_discount>
+			<optional_discount>0</optional_discount>
+			<max_discount>399999</max_discount>
+			<currency>RUR</currency>
+			<vin>Y4K86C2Z8TB949645</vin>
+			<description />
+			<images>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z8TB949645/1af612eb57b3e93be0133c6c98480ffe.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z8TB949645/e65b7ce1937e889589efcf39b1d54881.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z8TB949645/485c4cd026cdb5bcb9e7fcdd2177e842.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z8TB949645/e08d0bbf4b911c49a4ff4314b8f25679.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z8TB949645/acfd86515d03a313f39200f35b92fd84.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z8TB949645/816569973c47c3cf108b3e32a638b5ec.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z8TB949645/aea97d06e4f42b9373e56c69b457a3cb.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z8TB949645/4a773bfae99f3d07ebbb276b9959a0ba.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z8TB949645/42e888ed986f5bfeb7bc097594f2c358.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z8TB949645/8e334fcf17968966429f53cf4370a8dd.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z8TB949645/10a34ca39e33c1186c4dbb22e1c64be7.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z8TB949645/50b928022e5438bd410d122231e3e346.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z8TB949645/1ee81abd099b733c2c66b020fa4d9668.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z8TB949645/b7379f95436a794e69819a685684a614.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z8TB949645/2884b1a5a49e8a8dc6e6bc1fa9806def.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z8TB949645/12656f2071255e23800da34f619134f0.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z8TB949645/341257dd07ecf2009f4bbbb50b253220.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z8TB949645/4a0f8128e997658583be81ae0118e152.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z8TB949645/a393d39013345a93c364012cff4ac252.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z8TB949645/f8f7731152384fcee51ddfca9ae08890.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z8TB949645/59ff3915b9ca95498973faee27ea544c.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z8TB949645/93e38d072d653c456d0ee91f4fd76a02.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z8TB949645/83def669f174df9c9349b35ab2c0a452.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z8TB949645/cb5bad3c991068693d31416dd7fb6181.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z8TB949645/6e420644b43e9cda417d08b34d62b468.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z8TB949645/504d53e2e16c27f40aac303f9f347f50.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z8TB949645/448c432a521e0616914dcdd0892bd4d0.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z8TB949645/5333fe95058c567aea526c849b14ba6c.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z8TB949645/0ccfbc340f22e7951d12cd5758dbc1fc.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z8TB949645/9f53efa0f1115d5f0f10de346c22e8be.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z8TB949645/f284e39cddc5a5a5c8f9e0649e1db1b4.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z8TB949645/343aaa29010a8c42feb8630ca9c34f3a.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z8TB949645/30db4d55d609763165bea7ca86dbaf85.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z8TB949645/f67ff9bab8fa9ff152fa74f12bd139ff.jpeg</image>
+			</images>
+			<multiposting>
+				<classifieds>autoru,avito</classifieds>
+			</multiposting>
+		<url>https://belgee-orenburg.ru/cars/belgee-x50-plus-15-amt-147-hp-prestige-grey-2026/</url></car>
+		<car>
+			<unique_id>1670df1476d53dc3bb9fee15d6e6ca16</unique_id>
+			<mark_id>Belgee</mark_id>
+			<folder_id>X50+</folder_id>
+			<modification_id>1.5 AMT (147 л.с.)</modification_id>
+			<complectation_name>Престиж</complectation_name>
+			<body_type>Внедорожник</body_type>
+			<wheel>левый</wheel>
+			<color>Серый</color>
+			<metallic>да</metallic>
+			<availability>в наличии</availability>
+			<custom>растаможен</custom>
+			<run>5</run>
+			<year>2026</year>
+			<price>2699990</price>
+			<credit_discount>100000</credit_discount>
+			<insurance_discount>0</insurance_discount>
+			<tradein_discount>100000</tradein_discount>
+			<optional_discount>0</optional_discount>
+			<max_discount>399999</max_discount>
+			<currency>RUR</currency>
+			<vin>Y4K8622Z7TB948657</vin>
+			<description />
+			<images>
+				<image>https://photo.toyotasever.ru/Y4K8622Z7TB948657/73d5de06ab56e253090d87f139ce8efc.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K8622Z7TB948657/d66dbfc372152f9d8ecaeca4ee3bee9a.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K8622Z7TB948657/1c37d6fedac21b42eb23028b5550d8d1.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K8622Z7TB948657/096249194514ec9615549b4325b6520d.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K8622Z7TB948657/026bb219309262af0b649b9275e71bef.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K8622Z7TB948657/1924846e38e38fc6e4e6e05e70738934.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K8622Z7TB948657/2497e47cffd6d3cda35714d89fa830b2.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K8622Z7TB948657/afb8b37ab4de2ee008ac501f2df90deb.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K8622Z7TB948657/8d5089a824ad322ed60a521d40784fc7.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K8622Z7TB948657/9b1bc5a0aa13e6cf90cfd7746e8d91ee.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K8622Z7TB948657/5f785bb7a136c3a97348f35cad9fa86e.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K8622Z7TB948657/50e0d4d629e2dca59936ad145b0aa763.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K8622Z7TB948657/cbe93d6d5fa29d46ab07f97e901adc3d.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K8622Z7TB948657/36b02d11a4a75473095148bfaad65a99.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K8622Z7TB948657/05d8848e204a11e3b45da529dd31bf23.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K8622Z7TB948657/20c02dd25557b3a38b18f25990c6ea8e.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K8622Z7TB948657/c894536c9d83c25e272b7fd56f659071.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K8622Z7TB948657/e3bd68b6c345921ad3a13ad52b7eea05.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K8622Z7TB948657/3fdf17aece6501a084c0d7acf75ff39a.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K8622Z7TB948657/ada477276a9116ee023e019a4a28b38f.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K8622Z7TB948657/cf5a78eabb97ed197a2379dff7993a69.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K8622Z7TB948657/d9ea1c2b81b189329dca7660fc311dca.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K8622Z7TB948657/830d50acb77e5e185167362a36438366.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K8622Z7TB948657/f53848b7e86ae9a1bd9e0216418978ef.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K8622Z7TB948657/b05dc02e9754f411ff207b9d889d3055.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K8622Z7TB948657/ac30218c3d13e8d76c2b2b5648468854.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K8622Z7TB948657/10476cacfdbb4f428de90fca32957618.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K8622Z7TB948657/e5839f221f2fdf29b00bd761268abf2d.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K8622Z7TB948657/aed5a6835de4f487c7663fefd673daa1.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K8622Z7TB948657/9a034e0d3a7db994bff0ba289b26405e.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K8622Z7TB948657/251711f33292c23c7c59261a284b2794.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K8622Z7TB948657/6da42510878eb7bb4a0ffb687652a472.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K8622Z7TB948657/ca32c8f6b9c02282596b6157e8d3e42f.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K8622Z7TB948657/78705da2e513cabf075d821d1e8694ec.jpeg</image>
+			</images>
+			<multiposting>
+				<classifieds>autoru,avito</classifieds>
+			</multiposting>
+		<url>https://belgee-orenburg.ru/cars/belgee-x50-plus-15-amt-147-hp-prestige-grey-2026/</url></car>
+		<car>
+			<unique_id>0001785af5dbe96eac053cb7ec3e5965</unique_id>
+			<mark_id>Belgee</mark_id>
+			<folder_id>X50+</folder_id>
+			<modification_id>1.5 AMT (147 л.с.)</modification_id>
+			<complectation_name>Стиль</complectation_name>
+			<body_type>Внедорожник</body_type>
+			<wheel>левый</wheel>
+			<color>Белый</color>
+			<metallic>да</metallic>
+			<availability>в наличии</availability>
+			<custom>растаможен</custom>
+			<run>5</run>
+			<year>2026</year>
+			<price>2509990</price>
+			<credit_discount>100000</credit_discount>
+			<insurance_discount>0</insurance_discount>
+			<tradein_discount>100000</tradein_discount>
+			<optional_discount>0</optional_discount>
+			<max_discount>384799</max_discount>
+			<currency>RUR</currency>
+			<vin>Y4K86C2ZXTB952949</vin>
+			<description />
+			<images>
+				<image>https://photo.toyotasever.ru/Y4K86C2ZXTB952949/4410e0bc5e696b98b0d19f176f3a9239.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2ZXTB952949/dded1e3e225ef08310f4babcd4bce17f.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2ZXTB952949/295522221832dffc229c358c0c72605c.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2ZXTB952949/0c5e4ba1a8953e3602f7cef1a1fe7502.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2ZXTB952949/006a30a169366b9a7f609e1cab78bdec.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2ZXTB952949/e6e67e18cf976d036f9f2fb580b636b3.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2ZXTB952949/e0022555dddd2dceac71b757efd54ccf.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2ZXTB952949/9d687ec951dc6135bebbe000e28f169f.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2ZXTB952949/86f6b9da6e260aa29f0efafbeb4a2c8f.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2ZXTB952949/72f65c53522de9038680c538dbf22684.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2ZXTB952949/5fea147bc2271e681dd63b690bb1f529.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2ZXTB952949/f0ac4e231cfaea17d0f50f26bf2233ab.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2ZXTB952949/2cacefafa3ef5123d553f4c068238404.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2ZXTB952949/1f2dc757d7f88700b4a37ecc8e52ccce.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2ZXTB952949/1fdb800a8a78870d7d6c79d88971cfaf.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2ZXTB952949/064451ddc6a2fccb6013793d95766158.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2ZXTB952949/fd03e9fbdf2bd2fb192ec7222a1ee993.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2ZXTB952949/4b658ef87df047bf2c05a7fa654ed76f.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2ZXTB952949/e8faafd365fdf5326d0b1dcbd0b3ebf3.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2ZXTB952949/660d6f24aef3c480c08bdeca7649eb94.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2ZXTB952949/43f4907c51623c45556844ce94f02e9b.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2ZXTB952949/9722ce8c6146c2cb75944c0903a7f377.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2ZXTB952949/b82a0ea57ec317b10defe5e6aa5c6573.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2ZXTB952949/cf97d34521b7611531b85e6061f02c2d.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2ZXTB952949/5486487230d8a838b054052f9dd58ca8.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2ZXTB952949/b2bf70b900166e40ffc9520055803f17.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2ZXTB952949/2b06051f6892e93cfaa6bb1c7181d1c4.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2ZXTB952949/33206e7c25adec731a452a995262c329.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2ZXTB952949/fdfd0a8a19171e7c8c48b7c4c047a115.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2ZXTB952949/279f03d2b241a46f305b9360efd3d562.jpeg</image>
+			</images>
+			<multiposting>
+				<classifieds>autoru,avito</classifieds>
+			</multiposting>
+		<url>https://belgee-orenburg.ru/cars/belgee-x50-plus-15-amt-147-hp-style-white-2026/</url></car>
+		<car>
+			<unique_id>854e485e57c65694e835fbf30324c595</unique_id>
+			<mark_id>Belgee</mark_id>
+			<folder_id>X50+</folder_id>
+			<modification_id>1.5 AMT (147 л.с.)</modification_id>
+			<complectation_name>Стиль</complectation_name>
+			<body_type>Внедорожник</body_type>
+			<wheel>левый</wheel>
+			<color>Серебряный</color>
+			<metallic>да</metallic>
+			<availability>в наличии</availability>
+			<custom>растаможен</custom>
+			<run>5</run>
+			<year>2026</year>
+			<price>2509990</price>
+			<credit_discount>100000</credit_discount>
+			<insurance_discount>0</insurance_discount>
+			<tradein_discount>100000</tradein_discount>
+			<optional_discount>0</optional_discount>
+			<max_discount>384799</max_discount>
+			<currency>RUR</currency>
+			<vin>Y4K86C2ZXTB953020</vin>
+			<description />
+			<images>
+				<image>https://photo.toyotasever.ru/Y4K86C2ZXTB953020/a5582087b8b157716a4e645c4cca01a6.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2ZXTB953020/02c070bdd19d657eb19f232a3a75c390.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2ZXTB953020/b092c48fa69519dcb1c1a2c87933309b.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2ZXTB953020/29d01e8eaa0d194beb3a90f348d8cc89.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2ZXTB953020/91a05dc3f7f20080c72197737b247daf.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2ZXTB953020/9d6c04b8ddc2075206c0aab50ca9c146.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2ZXTB953020/a1c04916ea19fdb9cca9e585d6806139.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2ZXTB953020/6b802bc4f544688c93c3ea6ad71f9517.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2ZXTB953020/6827841f0fee1ca120aeaaee19146baf.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2ZXTB953020/4839a6d2004b5143e3559bf41637dd93.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2ZXTB953020/dbe5498da1beef5a661f4ae9dde15326.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2ZXTB953020/fe5a6412f734d93886b663d6cd5cad90.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2ZXTB953020/fe6574d2fe64f3ecf068791a6640a478.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2ZXTB953020/9ac5d9cfc9b4286517f781ae18835f85.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2ZXTB953020/50f99b21e55325228eddee2e1191a7fb.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2ZXTB953020/96c97d2f7bd3db7b7214818493c57d40.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2ZXTB953020/33ccc3d3f03ce62211fb59387bc7ce8a.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2ZXTB953020/167ad8997e2ea109c8bdb088c38440cc.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2ZXTB953020/baaa97f523811a0175216f30a495c7d5.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2ZXTB953020/29305dae86a91cee67708921fb5572c4.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2ZXTB953020/04ecd495c69c1a7eefa2955531341ed6.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2ZXTB953020/fc5474f7a4bf727351630d4c7a10c186.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2ZXTB953020/d15359aae9f37e7cbc5f40b264270b2a.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2ZXTB953020/312658f3b73cb099e09393779470bd15.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2ZXTB953020/5ef67dba69f0a1f548a16f22e27941a9.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2ZXTB953020/cf44a24156bb73d78e013c1cd0e302da.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2ZXTB953020/ff352b60d481501ef2e9bcfbdec59ee9.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2ZXTB953020/4311e1d35fd1e1d1c4cd50dbf6a8920a.jpeg</image>
+			</images>
+			<multiposting>
+				<classifieds>autoru,avito</classifieds>
+			</multiposting>
+		<url>https://belgee-orenburg.ru/cars/belgee-x50-plus-15-amt-147-hp-style-silver-2026/</url></car>
 		<car>
 			<unique_id>8331c0b8f4507ec592e27eca3a756914</unique_id>
 			<mark_id>Belgee</mark_id>
@@ -277,11 +894,11 @@
 			<run>7</run>
 			<year>2026</year>
 			<price>3039990</price>
-			<credit_discount>0</credit_discount>
+			<credit_discount>100000</credit_discount>
 			<insurance_discount>0</insurance_discount>
 			<tradein_discount>80000</tradein_discount>
 			<optional_discount>0</optional_discount>
-			<max_discount>469990</max_discount>
+			<max_discount>237200</max_discount>
 			<currency>RUR</currency>
 			<vin>Y4K8722D7TB320406</vin>
 			<description />
@@ -290,6 +907,79 @@
 				<classifieds>autoru,avito</classifieds>
 			</multiposting>
 		<url>https://belgee-orenburg.ru/cars/belgee-x70-i-facelift-15-amt-150-hp-4wd-prestige-white-2026/</url></car>
+		<car>
+			<unique_id>d8f2b91fee247dea2e00035ead26d3f8</unique_id>
+			<mark_id>Belgee</mark_id>
+			<folder_id>X70, I Рестайлинг</folder_id>
+			<modification_id>1.5 AT (150 л.с.)</modification_id>
+			<complectation_name>Стиль</complectation_name>
+			<body_type>Внедорожник</body_type>
+			<wheel>левый</wheel>
+			<color>Серый</color>
+			<metallic>да</metallic>
+			<availability>в наличии</availability>
+			<custom>растаможен</custom>
+			<run>5</run>
+			<year>2026</year>
+			<price>2745990</price>
+			<credit_discount>100000</credit_discount>
+			<insurance_discount>0</insurance_discount>
+			<tradein_discount>80000</tradein_discount>
+			<optional_discount>0</optional_discount>
+			<max_discount>231320</max_discount>
+			<currency>RUR</currency>
+			<vin>Y4K8722Z7TB322068</vin>
+			<description>❗❗❗❗ЛУЧШИЕ УCЛOВИЯ ПОKУПKИ AВТОМOБИЛЯ BELGEE❗❗❗❗
+
+Официальный дилер BELGEE - Партнер-Авто Оренбург
+Мы сделаем Вам самые лучшие условия на покупку нового автомобиля BELGEE X70 Стиль
+
+ Наш адрес: г. Оренбург, Загородное шоссе, зд. 13/2
+
+ГАРАНТИЯ
+⚡⚡ до 5 лет или до 150 000 км! Надежность, проверенная временем ⚡⚡
+⚡⚡ работы в ТО 1 – 5 по цене 1р. при покупке нового автомобиля ⚡⚡
+⚡⚡ дарим услугу «Шинный отель» при покупке нового автомобиля ⚡⚡</description>
+			<images>
+				<image>https://photo.toyotasever.ru/Y4K8722Z7TB322068/e53c4d1158893e697b77528a8b2a7edf.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K8722Z7TB322068/e127dde7c77483a41865393fb38847f1.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K8722Z7TB322068/642a82143d82d6d6ce0c7177f8cfedd5.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K8722Z7TB322068/81250e41c3ab7a0c60d89d21fdc1aefc.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K8722Z7TB322068/18e2fb9ba907d20794e778d4834d2040.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K8722Z7TB322068/1e1bf19ff03263ae4ad890612cc680fc.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K8722Z7TB322068/28dfe6cc8f587e5603d666dcfbf4a420.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K8722Z7TB322068/01a81d8376146083f3a3b5466fe9d27d.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K8722Z7TB322068/fac6a1eb93f4fcc1efe672769a8e77ea.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K8722Z7TB322068/ef5ccdc664620e099bdcd856fdf044bd.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K8722Z7TB322068/449422fa9bb2d19289dc420ba3f51595.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K8722Z7TB322068/34c333a4a811e99ae02677e09695baba.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K8722Z7TB322068/09600c522cb2c8e918e04448db0b901b.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K8722Z7TB322068/e21d05f8feb85393603a819d28e93b3d.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K8722Z7TB322068/9a3fd966929d91bb6af503f1faa53d79.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K8722Z7TB322068/f7bb8a35b424526bd18b059022f0d7c9.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K8722Z7TB322068/65282e322cd7c97c131f42c41d0a41c3.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K8722Z7TB322068/eae56fd6d084aed0df68445cc73770a2.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K8722Z7TB322068/319e8561ff5f0ee3a817d8a54a6b6cda.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K8722Z7TB322068/826693ce392ff97c03a20c3e2fa2252c.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K8722Z7TB322068/6b2844f101b97e46858b7cfcd874a1ca.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K8722Z7TB322068/8a3817583a38533891c6b821b214d6e9.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K8722Z7TB322068/b2e3a555d92ffd639d548ed484e49cfc.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K8722Z7TB322068/8b21c1302469a93f7be1cd35a967dd17.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K8722Z7TB322068/67f43d397befc36d897ac8c9ade8cf7f.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K8722Z7TB322068/0f91f597a6f0dba8f87bb57dadc4a470.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K8722Z7TB322068/3925fff7a9fe6e30c71fabaf2670def4.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K8722Z7TB322068/246a45c4a247dcb155874a5d610258de.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K8722Z7TB322068/bde86ef3b81911a40a656a1021941818.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K8722Z7TB322068/f3ffc1ef6d350c94071e1555d01b0b3f.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K8722Z7TB322068/565ae12f54314f8dd2b9fab2e4fdc16d.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K8722Z7TB322068/dcab02f33fcc37e50852e574174452a2.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K8722Z7TB322068/e7abfa8723ff572072aacab99c50f0b6.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K8722Z7TB322068/dba9d017ea839a4885a92af096c851a9.jpeg</image>
+			</images>
+			<multiposting>
+				<classifieds>autoru,avito</classifieds>
+			</multiposting>
+		<url>https://belgee-orenburg.ru/cars/belgee-x70-i-facelift-15-at-150-hp-style-basalt-gray-2026/</url></car>
 		<car>
 			<unique_id>7bb1d8202f3b3d328a052892e08bf5af</unique_id>
 			<mark_id>Belgee</mark_id>
@@ -305,11 +995,11 @@
 			<run>7</run>
 			<year>2026</year>
 			<price>2839990</price>
-			<credit_discount>0</credit_discount>
+			<credit_discount>100000</credit_discount>
 			<insurance_discount>0</insurance_discount>
 			<tradein_discount>80000</tradein_discount>
 			<optional_discount>0</optional_discount>
-			<max_discount>459990</max_discount>
+			<max_discount>233200</max_discount>
 			<currency>RUR</currency>
 			<vin>Y4K8722D8TB314274</vin>
 			<description />
@@ -333,11 +1023,11 @@
 			<run>13</run>
 			<year>2026</year>
 			<price>2839990</price>
-			<credit_discount>0</credit_discount>
+			<credit_discount>100000</credit_discount>
 			<insurance_discount>0</insurance_discount>
 			<tradein_discount>80000</tradein_discount>
 			<optional_discount>0</optional_discount>
-			<max_discount>459990</max_discount>
+			<max_discount>233200</max_discount>
 			<currency>RUR</currency>
 			<vin>Y4K8722D5TB320534</vin>
 			<description />
@@ -379,15 +1069,33 @@
 			<run>8</run>
 			<year>2026</year>
 			<price>2839990</price>
-			<credit_discount>0</credit_discount>
+			<credit_discount>100000</credit_discount>
 			<insurance_discount>0</insurance_discount>
 			<tradein_discount>80000</tradein_discount>
 			<optional_discount>0</optional_discount>
-			<max_discount>459990</max_discount>
+			<max_discount>233200</max_discount>
 			<currency>RUR</currency>
 			<vin>Y4K8722D6TB320512</vin>
 			<description />
-			<images />
+			<images>
+				<image>https://photo.toyotasever.ru/Y4K8722D6TB320512/cbe84f3b0fa3d00f11c1cfabed21ba48.jpg</image>
+				<image>https://photo.toyotasever.ru/Y4K8722D6TB320512/70e853035a74c23e2a1ffcf501c2bd6c.jpg</image>
+				<image>https://photo.toyotasever.ru/Y4K8722D6TB320512/d547c235ddb063a0f453cdd57181f85b.jpg</image>
+				<image>https://photo.toyotasever.ru/Y4K8722D6TB320512/1326e1b2d7cc9f926444edd3fbdf551e.jpg</image>
+				<image>https://photo.toyotasever.ru/Y4K8722D6TB320512/dd45024f536aabf01c331605ad2e6ecc.jpg</image>
+				<image>https://photo.toyotasever.ru/Y4K8722D6TB320512/05dd2dc802d7e7e28404243cd38319fe.jpg</image>
+				<image>https://photo.toyotasever.ru/Y4K8722D6TB320512/dcb0d0991a47f912589420912c5e14fe.jpg</image>
+				<image>https://photo.toyotasever.ru/Y4K8722D6TB320512/c0e1efd739b8b5efaa20386e26cd2065.jpg</image>
+				<image>https://photo.toyotasever.ru/Y4K8722D6TB320512/bfc47e9a2fbc531c0f0bb05310739cfe.jpg</image>
+				<image>https://photo.toyotasever.ru/Y4K8722D6TB320512/1029c09932afa52421d320064c1ee807.jpg</image>
+				<image>https://photo.toyotasever.ru/Y4K8722D6TB320512/7d4cdef33f68203c8bfb96e2d99b2b6f.jpg</image>
+				<image>https://photo.toyotasever.ru/Y4K8722D6TB320512/e92398b287fff80ba57b6eb01f9fa2c2.jpg</image>
+				<image>https://photo.toyotasever.ru/Y4K8722D6TB320512/e50874bdd54865b8811fb97cd92f2e7e.jpg</image>
+				<image>https://photo.toyotasever.ru/Y4K8722D6TB320512/d86a4fbb2edabe3653ceb2d899ab93df.jpg</image>
+				<image>https://photo.toyotasever.ru/Y4K8722D6TB320512/8c99b38d02581182860a05350b5bf2a8.jpg</image>
+				<image>https://photo.toyotasever.ru/Y4K8722D6TB320512/027fe6c8290f3ad25548af86093d9c3a.jpg</image>
+				<image>https://photo.toyotasever.ru/Y4K8722D6TB320512/9cc0ac91e77058d224189e41e2dd52fb.jpg</image>
+			</images>
 			<multiposting>
 				<classifieds>autoru,avito</classifieds>
 			</multiposting>
