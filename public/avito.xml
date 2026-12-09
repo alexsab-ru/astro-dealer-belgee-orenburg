@@ -709,7 +709,7 @@
 			<metallic>да</metallic>
 			<availability>в наличии</availability>
 			<custom>растаможен</custom>
-			<run>6</run>
+			<run>7</run>
 			<year>2026</year>
 			<price>2509990</price>
 			<credit_discount>100000</credit_discount>
@@ -880,79 +880,6 @@
 			</multiposting>
 		<url>https://belgee-orenburg.ru/cars/belgee-x70-i-facelift-15-amt-150-hp-4wd-prestige-white-2026/</url></car>
 		<car>
-			<unique_id>d8f2b91fee247dea2e00035ead26d3f8</unique_id>
-			<mark_id>Belgee</mark_id>
-			<folder_id>X70, I Рестайлинг</folder_id>
-			<modification_id>1.5 AT (150 л.с.)</modification_id>
-			<complectation_name>Стиль</complectation_name>
-			<body_type>Внедорожник</body_type>
-			<wheel>левый</wheel>
-			<color>Серый</color>
-			<metallic>да</metallic>
-			<availability>в наличии</availability>
-			<custom>растаможен</custom>
-			<run>6</run>
-			<year>2026</year>
-			<price>2745990</price>
-			<credit_discount>100000</credit_discount>
-			<insurance_discount>0</insurance_discount>
-			<tradein_discount>80000</tradein_discount>
-			<optional_discount>0</optional_discount>
-			<max_discount>231320</max_discount>
-			<currency>RUR</currency>
-			<vin>Y4K8722Z7TB322068</vin>
-			<description>❗❗❗❗ЛУЧШИЕ УCЛOВИЯ ПОKУПKИ AВТОМOБИЛЯ BELGEE❗❗❗❗
-
-Официальный дилер BELGEE - Партнер-Авто Оренбург
-Мы сделаем Вам самые лучшие условия на покупку нового автомобиля BELGEE X70 Стиль
-
- Наш адрес: г. Оренбург, Загородное шоссе, зд. 13/2
-
-ГАРАНТИЯ
-⚡⚡ до 5 лет или до 150 000 км! Надежность, проверенная временем ⚡⚡
-⚡⚡ работы в ТО 1 – 5 по цене 1р. при покупке нового автомобиля ⚡⚡
-⚡⚡ дарим услугу «Шинный отель» при покупке нового автомобиля ⚡⚡</description>
-			<images>
-				<image>https://photo.toyotasever.ru/Y4K8722Z7TB322068/e53c4d1158893e697b77528a8b2a7edf.jpeg</image>
-				<image>https://photo.toyotasever.ru/Y4K8722Z7TB322068/e127dde7c77483a41865393fb38847f1.jpeg</image>
-				<image>https://photo.toyotasever.ru/Y4K8722Z7TB322068/642a82143d82d6d6ce0c7177f8cfedd5.jpeg</image>
-				<image>https://photo.toyotasever.ru/Y4K8722Z7TB322068/81250e41c3ab7a0c60d89d21fdc1aefc.jpeg</image>
-				<image>https://photo.toyotasever.ru/Y4K8722Z7TB322068/18e2fb9ba907d20794e778d4834d2040.jpeg</image>
-				<image>https://photo.toyotasever.ru/Y4K8722Z7TB322068/1e1bf19ff03263ae4ad890612cc680fc.jpeg</image>
-				<image>https://photo.toyotasever.ru/Y4K8722Z7TB322068/28dfe6cc8f587e5603d666dcfbf4a420.jpeg</image>
-				<image>https://photo.toyotasever.ru/Y4K8722Z7TB322068/01a81d8376146083f3a3b5466fe9d27d.jpeg</image>
-				<image>https://photo.toyotasever.ru/Y4K8722Z7TB322068/fac6a1eb93f4fcc1efe672769a8e77ea.jpeg</image>
-				<image>https://photo.toyotasever.ru/Y4K8722Z7TB322068/ef5ccdc664620e099bdcd856fdf044bd.jpeg</image>
-				<image>https://photo.toyotasever.ru/Y4K8722Z7TB322068/449422fa9bb2d19289dc420ba3f51595.jpeg</image>
-				<image>https://photo.toyotasever.ru/Y4K8722Z7TB322068/34c333a4a811e99ae02677e09695baba.jpeg</image>
-				<image>https://photo.toyotasever.ru/Y4K8722Z7TB322068/09600c522cb2c8e918e04448db0b901b.jpeg</image>
-				<image>https://photo.toyotasever.ru/Y4K8722Z7TB322068/e21d05f8feb85393603a819d28e93b3d.jpeg</image>
-				<image>https://photo.toyotasever.ru/Y4K8722Z7TB322068/9a3fd966929d91bb6af503f1faa53d79.jpeg</image>
-				<image>https://photo.toyotasever.ru/Y4K8722Z7TB322068/f7bb8a35b424526bd18b059022f0d7c9.jpeg</image>
-				<image>https://photo.toyotasever.ru/Y4K8722Z7TB322068/65282e322cd7c97c131f42c41d0a41c3.jpeg</image>
-				<image>https://photo.toyotasever.ru/Y4K8722Z7TB322068/eae56fd6d084aed0df68445cc73770a2.jpeg</image>
-				<image>https://photo.toyotasever.ru/Y4K8722Z7TB322068/319e8561ff5f0ee3a817d8a54a6b6cda.jpeg</image>
-				<image>https://photo.toyotasever.ru/Y4K8722Z7TB322068/826693ce392ff97c03a20c3e2fa2252c.jpeg</image>
-				<image>https://photo.toyotasever.ru/Y4K8722Z7TB322068/6b2844f101b97e46858b7cfcd874a1ca.jpeg</image>
-				<image>https://photo.toyotasever.ru/Y4K8722Z7TB322068/8a3817583a38533891c6b821b214d6e9.jpeg</image>
-				<image>https://photo.toyotasever.ru/Y4K8722Z7TB322068/b2e3a555d92ffd639d548ed484e49cfc.jpeg</image>
-				<image>https://photo.toyotasever.ru/Y4K8722Z7TB322068/8b21c1302469a93f7be1cd35a967dd17.jpeg</image>
-				<image>https://photo.toyotasever.ru/Y4K8722Z7TB322068/67f43d397befc36d897ac8c9ade8cf7f.jpeg</image>
-				<image>https://photo.toyotasever.ru/Y4K8722Z7TB322068/0f91f597a6f0dba8f87bb57dadc4a470.jpeg</image>
-				<image>https://photo.toyotasever.ru/Y4K8722Z7TB322068/3925fff7a9fe6e30c71fabaf2670def4.jpeg</image>
-				<image>https://photo.toyotasever.ru/Y4K8722Z7TB322068/246a45c4a247dcb155874a5d610258de.jpeg</image>
-				<image>https://photo.toyotasever.ru/Y4K8722Z7TB322068/bde86ef3b81911a40a656a1021941818.jpeg</image>
-				<image>https://photo.toyotasever.ru/Y4K8722Z7TB322068/f3ffc1ef6d350c94071e1555d01b0b3f.jpeg</image>
-				<image>https://photo.toyotasever.ru/Y4K8722Z7TB322068/565ae12f54314f8dd2b9fab2e4fdc16d.jpeg</image>
-				<image>https://photo.toyotasever.ru/Y4K8722Z7TB322068/dcab02f33fcc37e50852e574174452a2.jpeg</image>
-				<image>https://photo.toyotasever.ru/Y4K8722Z7TB322068/e7abfa8723ff572072aacab99c50f0b6.jpeg</image>
-				<image>https://photo.toyotasever.ru/Y4K8722Z7TB322068/dba9d017ea839a4885a92af096c851a9.jpeg</image>
-			</images>
-			<multiposting>
-				<classifieds>autoru,avito</classifieds>
-			</multiposting>
-		<url>https://belgee-orenburg.ru/cars/belgee-x70-i-facelift-15-at-150-hp-style-basalt-gray-2026/</url></car>
-		<car>
 			<unique_id>7bb1d8202f3b3d328a052892e08bf5af</unique_id>
 			<mark_id>Belgee</mark_id>
 			<folder_id>X70, I Рестайлинг</folder_id>
@@ -980,52 +907,6 @@
 				<classifieds>autoru,avito</classifieds>
 			</multiposting>
 		<url>https://belgee-orenburg.ru/cars/belgee-x70-i-facelift-15-amt-150-hp-4wd-style-silver-2026/</url></car>
-		<car>
-			<unique_id>0e03bd1b2f90726c3aa50477630e5c0c</unique_id>
-			<mark_id>Belgee</mark_id>
-			<folder_id>X70, I Рестайлинг</folder_id>
-			<modification_id>1.5 AMT (150 л.с.) 4WD</modification_id>
-			<complectation_name>Стиль</complectation_name>
-			<body_type>Внедорожник</body_type>
-			<wheel>левый</wheel>
-			<color>Серый</color>
-			<metallic>да</metallic>
-			<availability>в наличии</availability>
-			<custom>растаможен</custom>
-			<run>13</run>
-			<year>2026</year>
-			<price>2839990</price>
-			<credit_discount>100000</credit_discount>
-			<insurance_discount>0</insurance_discount>
-			<tradein_discount>80000</tradein_discount>
-			<optional_discount>0</optional_discount>
-			<max_discount>233200</max_discount>
-			<currency>RUR</currency>
-			<vin>Y4K8722D5TB320534</vin>
-			<description />
-			<images>
-				<image>https://photo.toyotasever.ru/Y4K8722D5TB320534/e0ba5059b41ab2d21a0d98c65ab2ff4f.jpg</image>
-				<image>https://photo.toyotasever.ru/Y4K8722D5TB320534/b082d54744f2ff2e9293f506f7fd0219.jpg</image>
-				<image>https://photo.toyotasever.ru/Y4K8722D5TB320534/882e01f7d8a7ae4ab4cc08ca365ddd04.jpg</image>
-				<image>https://photo.toyotasever.ru/Y4K8722D5TB320534/8d84986f7fc3d5d8d3764b934991d14d.jpg</image>
-				<image>https://photo.toyotasever.ru/Y4K8722D5TB320534/81db95d867d816cd5522268cc478083f.jpg</image>
-				<image>https://photo.toyotasever.ru/Y4K8722D5TB320534/ae99b57858b6c0fb8a7893c47176c333.jpg</image>
-				<image>https://photo.toyotasever.ru/Y4K8722D5TB320534/bb718130a62b5ab44c69a13810a1fb20.jpg</image>
-				<image>https://photo.toyotasever.ru/Y4K8722D5TB320534/600374956d10037a60fcb3949f721dd1.jpg</image>
-				<image>https://photo.toyotasever.ru/Y4K8722D5TB320534/d26128c0e153b8c6e1f199386eee7a26.jpg</image>
-				<image>https://photo.toyotasever.ru/Y4K8722D5TB320534/a8d4491f59096b1123c0a38a7ac37a4b.jpg</image>
-				<image>https://photo.toyotasever.ru/Y4K8722D5TB320534/17966a2ba05c7587e6fdfb2c04282d1f.jpg</image>
-				<image>https://photo.toyotasever.ru/Y4K8722D5TB320534/ed2ae3a47ba7e6fca9edf5fe0815ea9c.jpg</image>
-				<image>https://photo.toyotasever.ru/Y4K8722D5TB320534/5a802411fe3699a221689ccb5738f2e4.jpg</image>
-				<image>https://photo.toyotasever.ru/Y4K8722D5TB320534/363a3eaec1d7bb1e48531b4b0cfa7885.jpg</image>
-				<image>https://photo.toyotasever.ru/Y4K8722D5TB320534/510fb7bb193142b0a5256d77cf467e04.jpg</image>
-				<image>https://photo.toyotasever.ru/Y4K8722D5TB320534/302a270c4850d92fb31cc4456695eb71.jpg</image>
-				<image>https://photo.toyotasever.ru/Y4K8722D5TB320534/917cdeecce8a29476ebfd8949c166c0c.jpg</image>
-			</images>
-			<multiposting>
-				<classifieds>autoru,avito</classifieds>
-			</multiposting>
-		<url>https://belgee-orenburg.ru/cars/belgee-x70-i-facelift-15-amt-150-hp-4wd-style-basalt-gray-2026/</url></car>
 		<car>
 			<unique_id>19fbb00c08966547d917a06111c4450d</unique_id>
 			<mark_id>Belgee</mark_id>
