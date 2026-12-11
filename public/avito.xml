@@ -257,69 +257,6 @@
 			</multiposting>
 		<url>https://belgee-orenburg.ru/cars/belgee-x50-plus-15-amt-147-hp-prestige-white-2026/</url></car>
 		<car>
-			<unique_id>9de1118b39e3b28d127ecc67917af04b</unique_id>
-			<mark_id>Belgee</mark_id>
-			<folder_id>X50+</folder_id>
-			<modification_id>1.5 AMT (147 л.с.)</modification_id>
-			<complectation_name>Престиж</complectation_name>
-			<body_type>Внедорожник</body_type>
-			<wheel>левый</wheel>
-			<color>Серый</color>
-			<metallic>да</metallic>
-			<availability>в наличии</availability>
-			<custom>растаможен</custom>
-			<run>8</run>
-			<year>2026</year>
-			<price>2699990</price>
-			<credit_discount>100000</credit_discount>
-			<insurance_discount>0</insurance_discount>
-			<tradein_discount>100000</tradein_discount>
-			<optional_discount>0</optional_discount>
-			<max_discount>399999</max_discount>
-			<currency>RUR</currency>
-			<vin>Y4K8622Z5TB947989</vin>
-			<description />
-			<images>
-				<image>https://photo.toyotasever.ru/Y4K8622Z5TB947989/c34658e47335e53eedbeb740d4ee9b11.jpeg</image>
-				<image>https://photo.toyotasever.ru/Y4K8622Z5TB947989/191926803cdd287eaf5af0cbdd9146fe.jpeg</image>
-				<image>https://photo.toyotasever.ru/Y4K8622Z5TB947989/20c5eb267bc8aff4735f49cf713ed9f7.jpeg</image>
-				<image>https://photo.toyotasever.ru/Y4K8622Z5TB947989/47b693ad551ded8f92952694af59e002.jpeg</image>
-				<image>https://photo.toyotasever.ru/Y4K8622Z5TB947989/9d45c9dc8e08aa689cecceb48931a313.jpeg</image>
-				<image>https://photo.toyotasever.ru/Y4K8622Z5TB947989/0d97378225b967519776d915e3e8accb.jpeg</image>
-				<image>https://photo.toyotasever.ru/Y4K8622Z5TB947989/532d5889468f7846e41dd7265fee5e63.jpeg</image>
-				<image>https://photo.toyotasever.ru/Y4K8622Z5TB947989/c9a50a0930f8c1230cc59010facc7654.jpeg</image>
-				<image>https://photo.toyotasever.ru/Y4K8622Z5TB947989/2f692d23a94b5e3e141fd7d6d72eb259.jpeg</image>
-				<image>https://photo.toyotasever.ru/Y4K8622Z5TB947989/a9de2eec42427f125d9920b0686cfa5f.jpeg</image>
-				<image>https://photo.toyotasever.ru/Y4K8622Z5TB947989/73b47114f96acb6a173ac5c51cfb649b.jpeg</image>
-				<image>https://photo.toyotasever.ru/Y4K8622Z5TB947989/a545038516a62ac753c76291eb1e3693.jpeg</image>
-				<image>https://photo.toyotasever.ru/Y4K8622Z5TB947989/ebc602020fb80a61e61a9e5d642709ca.jpeg</image>
-				<image>https://photo.toyotasever.ru/Y4K8622Z5TB947989/337fa971e94aabf0b57c7d64c82d34d0.jpeg</image>
-				<image>https://photo.toyotasever.ru/Y4K8622Z5TB947989/4ec355679ca83cab1676c56f66c8ace0.jpeg</image>
-				<image>https://photo.toyotasever.ru/Y4K8622Z5TB947989/0774e2450b5b5da3290dcd710d89a8bc.jpeg</image>
-				<image>https://photo.toyotasever.ru/Y4K8622Z5TB947989/df21fe236fe52af1af26ded727af99af.jpeg</image>
-				<image>https://photo.toyotasever.ru/Y4K8622Z5TB947989/8f03e9f99c334f447fba22ef85212336.jpeg</image>
-				<image>https://photo.toyotasever.ru/Y4K8622Z5TB947989/92957e7c95982ba4da159e8f3b99f352.jpeg</image>
-				<image>https://photo.toyotasever.ru/Y4K8622Z5TB947989/4732067677fdd4b930e8f0b08ef55ffc.jpeg</image>
-				<image>https://photo.toyotasever.ru/Y4K8622Z5TB947989/a8de6aa2b4977955cb4a9e910d5f711b.jpeg</image>
-				<image>https://photo.toyotasever.ru/Y4K8622Z5TB947989/c3630ba733cf9c8aab483759c68a4357.jpeg</image>
-				<image>https://photo.toyotasever.ru/Y4K8622Z5TB947989/6a83c367064c38dbb654a95a9fca8dfc.jpeg</image>
-				<image>https://photo.toyotasever.ru/Y4K8622Z5TB947989/26461c2659d0657f0a53fe707ce6792b.jpeg</image>
-				<image>https://photo.toyotasever.ru/Y4K8622Z5TB947989/0cd7f59aec89d7a2d56317b2b0a974cd.jpeg</image>
-				<image>https://photo.toyotasever.ru/Y4K8622Z5TB947989/ce3c26bce52e2f285a39541ccd40d47c.jpeg</image>
-				<image>https://photo.toyotasever.ru/Y4K8622Z5TB947989/e12e0b5241b801493a268c6d0a2d1cde.jpeg</image>
-				<image>https://photo.toyotasever.ru/Y4K8622Z5TB947989/54e84f2a702ca93d504f8e7e2b7c59ba.jpeg</image>
-				<image>https://photo.toyotasever.ru/Y4K8622Z5TB947989/0fabd207aa024f047f35383241b8ca48.jpeg</image>
-				<image>https://photo.toyotasever.ru/Y4K8622Z5TB947989/628a0b1d067805f0324ae3a5862c2ece.jpeg</image>
-				<image>https://photo.toyotasever.ru/Y4K8622Z5TB947989/0e249e6289f75f64cf0179406d62a917.jpeg</image>
-				<image>https://photo.toyotasever.ru/Y4K8622Z5TB947989/bdcf21c63a27a499fbc5a1bbe574876f.jpeg</image>
-				<image>https://photo.toyotasever.ru/Y4K8622Z5TB947989/994de67fe20ba57e85c2cec6fe08b576.jpeg</image>
-				<image>https://photo.toyotasever.ru/Y4K8622Z5TB947989/7505dc7b6765819f7f787cf2ccc74225.jpeg</image>
-			</images>
-			<multiposting>
-				<classifieds>autoru,avito</classifieds>
-			</multiposting>
-		<url>https://belgee-orenburg.ru/cars/belgee-x50-plus-15-amt-147-hp-prestige-grey-2026/</url></car>
-		<car>
 			<unique_id>691955a58b4df7c69280fa5eb7c140fd</unique_id>
 			<mark_id>Belgee</mark_id>
 			<folder_id>X50+</folder_id>
@@ -520,7 +457,7 @@
 			<metallic>да</metallic>
 			<availability>в наличии</availability>
 			<custom>растаможен</custom>
-			<run>6</run>
+			<run>7</run>
 			<year>2026</year>
 			<price>2699990</price>
 			<credit_discount>100000</credit_discount>
@@ -768,7 +705,7 @@
 			<metallic>нет</metallic>
 			<availability>в наличии</availability>
 			<custom>растаможен</custom>
-			<run>7</run>
+			<run>8</run>
 			<year>2026</year>
 			<price>2609990</price>
 			<credit_discount>0</credit_discount>
