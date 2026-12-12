@@ -31,70 +31,8 @@
         <image>https://img.upspace.ru/cars/belgee-orenburg.ru/new/Y4K8622Z0TB948550/9/full.webp?v=3b019f247dcf</image>
         <image>https://img.upspace.ru/cars/belgee-orenburg.ru/new/Y4K8622Z0TB948550/10/full.webp?v=24c8705ca6f9</image>
         <image>https://img.upspace.ru/cars/belgee-orenburg.ru/new/Y4K8622Z0TB948550/11/full.webp?v=35f434f8bee1</image>
-      </images>
-    </car>
-    <car>
-      <unique_id>Y4K8622Z1TB947875</unique_id>
-      <url>https://belgee-orenburg.ru/cars/belgee-x50-plus-15-amt-147-hp-prestige-white-2026/</url>
-      <mark_id>Belgee</mark_id>
-      <folder_id>X50+</folder_id>
-      <year>2026</year>
-      <vin>Y4K8622Z1TB947875</vin>
-      <price>2699990</price>
-      <sale_price>2299991</sale_price>
-      <currency>RUR</currency>
-      <owners_number>Не было владельцев</owners_number>
-      <max_benefit>399999</max_benefit>
-      <color>белый</color>
-      <availability>В наличии</availability>
-      <body_type>Внедорожник</body_type>
-      <run>7</run>
-      <description>Автомобиль Belgee X50+, Престиж, 1.5 AMT (147 л.с.), 2026 г., белый</description>
-      <images>
-        <image>https://img.upspace.ru/cars/belgee-orenburg.ru/new/Y4K8622Z1TB947875/0/full.webp?v=ada6ac9296f9</image>
-        <image>https://img.upspace.ru/cars/belgee-orenburg.ru/new/Y4K8622Z1TB947875/1/full.webp?v=dd2809b64b3b</image>
-        <image>https://img.upspace.ru/cars/belgee-orenburg.ru/new/Y4K8622Z1TB947875/2/full.webp?v=f5a06f45b9aa</image>
-        <image>https://img.upspace.ru/cars/belgee-orenburg.ru/new/Y4K8622Z1TB947875/3/full.webp?v=fb3cd7840c4e</image>
-        <image>https://img.upspace.ru/cars/belgee-orenburg.ru/new/Y4K8622Z1TB947875/4/full.webp?v=49e6fe340a0d</image>
-        <image>https://img.upspace.ru/cars/belgee-orenburg.ru/new/Y4K8622Z1TB947875/5/full.webp?v=11028bc782c2</image>
-        <image>https://img.upspace.ru/cars/belgee-orenburg.ru/new/Y4K8622Z1TB947875/6/full.webp?v=5504b864e747</image>
-        <image>https://img.upspace.ru/cars/belgee-orenburg.ru/new/Y4K8622Z1TB947875/7/full.webp?v=b6ce368f078e</image>
-        <image>https://img.upspace.ru/cars/belgee-orenburg.ru/new/Y4K8622Z1TB947875/8/full.webp?v=0262419b569e</image>
-        <image>https://img.upspace.ru/cars/belgee-orenburg.ru/new/Y4K8622Z1TB947875/9/full.webp?v=257b4c935bfe</image>
-        <image>https://img.upspace.ru/cars/belgee-orenburg.ru/new/Y4K8622Z1TB947875/10/full.webp?v=8a6ce5537e42</image>
-        <image>https://img.upspace.ru/cars/belgee-orenburg.ru/new/Y4K8622Z1TB947875/11/full.webp?v=2f9d511cdd18</image>
-      </images>
-    </car>
-    <car>
-      <unique_id>Y4K8622Z7TB948657</unique_id>
-      <url>https://belgee-orenburg.ru/cars/belgee-x50-plus-15-amt-147-hp-prestige-grey-2026/</url>
-      <mark_id>Belgee</mark_id>
-      <folder_id>X50+</folder_id>
-      <year>2026</year>
-      <vin>Y4K8622Z7TB948657</vin>
-      <price>2699990</price>
-      <sale_price>2299991</sale_price>
-      <currency>RUR</currency>
-      <owners_number>Не было владельцев</owners_number>
-      <max_benefit>399999</max_benefit>
-      <color>серый</color>
-      <availability>В наличии</availability>
-      <body_type>Внедорожник</body_type>
-      <run>6</run>
-      <description>Автомобиль Belgee X50+, Престиж, 1.5 AMT (147 л.с.), 2026 г., серый</description>
-      <images>
-        <image>https://img.upspace.ru/cars/belgee-orenburg.ru/new/Y4K8622Z7TB948657/0/full.webp?v=37a5d4db6c11</image>
-        <image>https://img.upspace.ru/cars/belgee-orenburg.ru/new/Y4K8622Z7TB948657/1/full.webp?v=744dc1c54d1e</image>
-        <image>https://img.upspace.ru/cars/belgee-orenburg.ru/new/Y4K8622Z7TB948657/2/full.webp?v=2c4ac3cb5ffc</image>
-        <image>https://img.upspace.ru/cars/belgee-orenburg.ru/new/Y4K8622Z7TB948657/3/full.webp?v=4735f5a5b012</image>
-        <image>https://img.upspace.ru/cars/belgee-orenburg.ru/new/Y4K8622Z7TB948657/4/full.webp?v=9aa90112e15d</image>
-        <image>https://img.upspace.ru/cars/belgee-orenburg.ru/new/Y4K8622Z7TB948657/5/full.webp?v=8eee96070cef</image>
-        <image>https://img.upspace.ru/cars/belgee-orenburg.ru/new/Y4K8622Z7TB948657/6/full.webp?v=fc56ed48ce67</image>
-        <image>https://img.upspace.ru/cars/belgee-orenburg.ru/new/Y4K8622Z7TB948657/7/full.webp?v=97d350e5ba84</image>
-        <image>https://img.upspace.ru/cars/belgee-orenburg.ru/new/Y4K8622Z7TB948657/8/full.webp?v=77071edbcd10</image>
-        <image>https://img.upspace.ru/cars/belgee-orenburg.ru/new/Y4K8622Z7TB948657/9/full.webp?v=b3e1a7046bb6</image>
-        <image>https://img.upspace.ru/cars/belgee-orenburg.ru/new/Y4K8622Z7TB948657/10/full.webp?v=657e12acff08</image>
-        <image>https://img.upspace.ru/cars/belgee-orenburg.ru/new/Y4K8622Z7TB948657/11/full.webp?v=13bdf5419a04</image>
+        <image>https://img.upspace.ru/cars/belgee-orenburg.ru/new/Y4K8622Z0TB948550/12/full.webp?v=597db3817b08</image>
+        <image>https://img.upspace.ru/cars/belgee-orenburg.ru/new/Y4K8622Z0TB948550/13/full.webp?v=082c017bec04</image>
       </images>
     </car>
     <car>
@@ -127,6 +65,8 @@
         <image>https://img.upspace.ru/cars/belgee-orenburg.ru/new/Y4K86C2Z0TB951339/9/full.webp?v=9fb4d5dfa551</image>
         <image>https://img.upspace.ru/cars/belgee-orenburg.ru/new/Y4K86C2Z0TB951339/10/full.webp?v=f10d0271785e</image>
         <image>https://img.upspace.ru/cars/belgee-orenburg.ru/new/Y4K86C2Z0TB951339/11/full.webp?v=2b00dcb8ae08</image>
+        <image>https://img.upspace.ru/cars/belgee-orenburg.ru/new/Y4K86C2Z0TB951339/12/full.webp?v=b416ff55f1c9</image>
+        <image>https://img.upspace.ru/cars/belgee-orenburg.ru/new/Y4K86C2Z0TB951339/13/full.webp?v=37f1066d565c</image>
       </images>
     </car>
     <car>
@@ -159,6 +99,8 @@
         <image>https://img.upspace.ru/cars/belgee-orenburg.ru/new/Y4K86C2Z2TB950368/9/full.webp?v=5040bf7098bf</image>
         <image>https://img.upspace.ru/cars/belgee-orenburg.ru/new/Y4K86C2Z2TB950368/10/full.webp?v=fb8e303b3511</image>
         <image>https://img.upspace.ru/cars/belgee-orenburg.ru/new/Y4K86C2Z2TB950368/11/full.webp?v=3590e7ae04ac</image>
+        <image>https://img.upspace.ru/cars/belgee-orenburg.ru/new/Y4K86C2Z2TB950368/12/full.webp?v=16b5a36d9a35</image>
+        <image>https://img.upspace.ru/cars/belgee-orenburg.ru/new/Y4K86C2Z2TB950368/13/full.webp?v=680747abd9c8</image>
       </images>
     </car>
     <car>
@@ -191,6 +133,8 @@
         <image>https://img.upspace.ru/cars/belgee-orenburg.ru/new/Y4K86C2Z4TB951246/9/full.webp?v=1ccc5e8092dc</image>
         <image>https://img.upspace.ru/cars/belgee-orenburg.ru/new/Y4K86C2Z4TB951246/10/full.webp?v=e7fb9bbec158</image>
         <image>https://img.upspace.ru/cars/belgee-orenburg.ru/new/Y4K86C2Z4TB951246/11/full.webp?v=ff91a9d82815</image>
+        <image>https://img.upspace.ru/cars/belgee-orenburg.ru/new/Y4K86C2Z4TB951246/12/full.webp?v=8c4cfbbd5a54</image>
+        <image>https://img.upspace.ru/cars/belgee-orenburg.ru/new/Y4K86C2Z4TB951246/13/full.webp?v=4654bab832e0</image>
       </images>
     </car>
     <car>
@@ -223,6 +167,8 @@
         <image>https://img.upspace.ru/cars/belgee-orenburg.ru/new/Y4K86C2Z5TB950249/9/full.webp?v=328e9b98de56</image>
         <image>https://img.upspace.ru/cars/belgee-orenburg.ru/new/Y4K86C2Z5TB950249/10/full.webp?v=5687bfa3a716</image>
         <image>https://img.upspace.ru/cars/belgee-orenburg.ru/new/Y4K86C2Z5TB950249/11/full.webp?v=6672aeef5962</image>
+        <image>https://img.upspace.ru/cars/belgee-orenburg.ru/new/Y4K86C2Z5TB950249/12/full.webp?v=81348c6e809a</image>
+        <image>https://img.upspace.ru/cars/belgee-orenburg.ru/new/Y4K86C2Z5TB950249/13/full.webp?v=67cb082ed8c6</image>
       </images>
     </car>
     <car>
@@ -255,6 +201,8 @@
         <image>https://img.upspace.ru/cars/belgee-orenburg.ru/new/Y4K86C2Z6TB950308/9/full.webp?v=24331e007a6a</image>
         <image>https://img.upspace.ru/cars/belgee-orenburg.ru/new/Y4K86C2Z6TB950308/10/full.webp?v=6ce9f9faae19</image>
         <image>https://img.upspace.ru/cars/belgee-orenburg.ru/new/Y4K86C2Z6TB950308/11/full.webp?v=6a7cbc38811d</image>
+        <image>https://img.upspace.ru/cars/belgee-orenburg.ru/new/Y4K86C2Z6TB950308/12/full.webp?v=123536f4b8ff</image>
+        <image>https://img.upspace.ru/cars/belgee-orenburg.ru/new/Y4K86C2Z6TB950308/13/full.webp?v=f57b492a5ad9</image>
       </images>
     </car>
     <car>
@@ -287,6 +235,8 @@
         <image>https://img.upspace.ru/cars/belgee-orenburg.ru/new/Y4K86C2Z8TB949645/9/full.webp?v=12c30e999c7e</image>
         <image>https://img.upspace.ru/cars/belgee-orenburg.ru/new/Y4K86C2Z8TB949645/10/full.webp?v=06f3d06ef278</image>
         <image>https://img.upspace.ru/cars/belgee-orenburg.ru/new/Y4K86C2Z8TB949645/11/full.webp?v=e14888b8c558</image>
+        <image>https://img.upspace.ru/cars/belgee-orenburg.ru/new/Y4K86C2Z8TB949645/12/full.webp?v=587cb8befc28</image>
+        <image>https://img.upspace.ru/cars/belgee-orenburg.ru/new/Y4K86C2Z8TB949645/13/full.webp?v=c4332651517c</image>
       </images>
     </car>
     <car>
@@ -319,38 +269,8 @@
         <image>https://img.upspace.ru/cars/belgee-orenburg.ru/new/Y4K86C2ZXTB950330/9/full.webp?v=101d59ad2dfe</image>
         <image>https://img.upspace.ru/cars/belgee-orenburg.ru/new/Y4K86C2ZXTB950330/10/full.webp?v=30e77456087b</image>
         <image>https://img.upspace.ru/cars/belgee-orenburg.ru/new/Y4K86C2ZXTB950330/11/full.webp?v=de267a716a28</image>
-      </images>
-    </car>
-    <car>
-      <unique_id>Y4K86C2ZXTB952949</unique_id>
-      <url>https://belgee-orenburg.ru/cars/belgee-x50-plus-15-amt-147-hp-style-white-2026/</url>
-      <mark_id>Belgee</mark_id>
-      <folder_id>X50+</folder_id>
-      <year>2026</year>
-      <vin>Y4K86C2ZXTB952949</vin>
-      <price>2509990</price>
-      <sale_price>2125191</sale_price>
-      <currency>RUR</currency>
-      <owners_number>Не было владельцев</owners_number>
-      <max_benefit>384799</max_benefit>
-      <color>белый</color>
-      <availability>В наличии</availability>
-      <body_type>Внедорожник</body_type>
-      <run>7</run>
-      <description>Автомобиль Belgee X50+, Стиль, 1.5 AMT (147 л.с.), 2026 г., белый</description>
-      <images>
-        <image>https://img.upspace.ru/cars/belgee-orenburg.ru/new/Y4K86C2ZXTB952949/0/full.webp?v=e8856439e52f</image>
-        <image>https://img.upspace.ru/cars/belgee-orenburg.ru/new/Y4K86C2ZXTB952949/1/full.webp?v=da9ff404d9a9</image>
-        <image>https://img.upspace.ru/cars/belgee-orenburg.ru/new/Y4K86C2ZXTB952949/2/full.webp?v=55422ae8b1a9</image>
-        <image>https://img.upspace.ru/cars/belgee-orenburg.ru/new/Y4K86C2ZXTB952949/3/full.webp?v=f86abe884748</image>
-        <image>https://img.upspace.ru/cars/belgee-orenburg.ru/new/Y4K86C2ZXTB952949/4/full.webp?v=ff309958f598</image>
-        <image>https://img.upspace.ru/cars/belgee-orenburg.ru/new/Y4K86C2ZXTB952949/5/full.webp?v=c0baeaf59b93</image>
-        <image>https://img.upspace.ru/cars/belgee-orenburg.ru/new/Y4K86C2ZXTB952949/6/full.webp?v=4fca4f976adf</image>
-        <image>https://img.upspace.ru/cars/belgee-orenburg.ru/new/Y4K86C2ZXTB952949/7/full.webp?v=80f76831d87f</image>
-        <image>https://img.upspace.ru/cars/belgee-orenburg.ru/new/Y4K86C2ZXTB952949/8/full.webp?v=c32d947eb697</image>
-        <image>https://img.upspace.ru/cars/belgee-orenburg.ru/new/Y4K86C2ZXTB952949/9/full.webp?v=3301ec6d1e4e</image>
-        <image>https://img.upspace.ru/cars/belgee-orenburg.ru/new/Y4K86C2ZXTB952949/10/full.webp?v=24ee744c155e</image>
-        <image>https://img.upspace.ru/cars/belgee-orenburg.ru/new/Y4K86C2ZXTB952949/11/full.webp?v=9fa772e8bf28</image>
+        <image>https://img.upspace.ru/cars/belgee-orenburg.ru/new/Y4K86C2ZXTB950330/12/full.webp?v=9d16ad61e3f3</image>
+        <image>https://img.upspace.ru/cars/belgee-orenburg.ru/new/Y4K86C2ZXTB950330/13/full.webp?v=ec4eaaee9d4b</image>
       </images>
     </car>
     <car>
@@ -383,6 +303,8 @@
         <image>https://img.upspace.ru/cars/belgee-orenburg.ru/new/Y4K8722D6TB320512/9/full.webp?v=9993ca4e918d</image>
         <image>https://img.upspace.ru/cars/belgee-orenburg.ru/new/Y4K8722D6TB320512/10/full.webp?v=362324c35d26</image>
         <image>https://img.upspace.ru/cars/belgee-orenburg.ru/new/Y4K8722D6TB320512/11/full.webp?v=60573437d720</image>
+        <image>https://img.upspace.ru/cars/belgee-orenburg.ru/new/Y4K8722D6TB320512/12/full.webp?v=8fcbb40e1e2c</image>
+        <image>https://img.upspace.ru/cars/belgee-orenburg.ru/new/Y4K8722D6TB320512/13/full.webp?v=63e271860688</image>
       </images>
     </car>
   </cars>
