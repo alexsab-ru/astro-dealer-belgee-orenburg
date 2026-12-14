@@ -1,6 +1,90 @@
 <?xml version='1.0' encoding='utf-8'?>
 <data>
   <cars><car>
+			<unique_id>38f254c3c93aa63d31a8bc40b2cfe2ee</unique_id>
+			<mark_id>Belgee</mark_id>
+			<folder_id>S50</folder_id>
+			<modification_id>1.5 MT (122 л.с.)</modification_id>
+			<complectation_name>Актив</complectation_name>
+			<body_type>Седан</body_type>
+			<wheel>левый</wheel>
+			<color>Белый</color>
+			<metallic>да</metallic>
+			<availability>в наличии</availability>
+			<custom>растаможен</custom>
+			<run>5</run>
+			<year>2026</year>
+			<price>1929990</price>
+			<credit_discount>0</credit_discount>
+			<insurance_discount>0</insurance_discount>
+			<tradein_discount>200000</tradein_discount>
+			<optional_discount>0</optional_discount>
+			<max_discount>200000</max_discount>
+			<currency>RUR</currency>
+			<vin>Y4K8824SXVB200224</vin>
+			<description />
+			<images />
+			<multiposting>
+				<classifieds>autoru,avito</classifieds>
+			</multiposting>
+		<url>https://belgee-orenburg.ru/cars/belgee-s50-15-mt-122-hp-active-4wd-crystal-white-2026/</url></car>
+		<car>
+			<unique_id>87cd4df30ce8ba71b2668e09aa58122c</unique_id>
+			<mark_id>Belgee</mark_id>
+			<folder_id>X50+</folder_id>
+			<modification_id>1.5 AMT (147 л.с.)</modification_id>
+			<complectation_name>Актив</complectation_name>
+			<body_type>Внедорожник</body_type>
+			<wheel>левый</wheel>
+			<color>Белый</color>
+			<metallic>да</metallic>
+			<availability>в наличии</availability>
+			<custom>растаможен</custom>
+			<run>5</run>
+			<year>2026</year>
+			<price>2319990</price>
+			<credit_discount>100000</credit_discount>
+			<insurance_discount>0</insurance_discount>
+			<tradein_discount>100000</tradein_discount>
+			<optional_discount>0</optional_discount>
+			<max_discount>369599</max_discount>
+			<currency>RUR</currency>
+			<vin>Y4K86C2Z6TB953399</vin>
+			<description />
+			<images />
+			<multiposting>
+				<classifieds>autoru,avito</classifieds>
+			</multiposting>
+		<url>https://belgee-orenburg.ru/cars/belgee-x50-plus-15-amt-147-hp-active-4wd-white-2026/</url></car>
+		<car>
+			<unique_id>900b464fd7cafaf99bf1f6cd64d66eaa</unique_id>
+			<mark_id>Belgee</mark_id>
+			<folder_id>X50+</folder_id>
+			<modification_id>1.5 AMT (147 л.с.)</modification_id>
+			<complectation_name>Актив</complectation_name>
+			<body_type>Внедорожник</body_type>
+			<wheel>левый</wheel>
+			<color>Серебряный</color>
+			<metallic>да</metallic>
+			<availability>в наличии</availability>
+			<custom>растаможен</custom>
+			<run>6</run>
+			<year>2026</year>
+			<price>2319990</price>
+			<credit_discount>100000</credit_discount>
+			<insurance_discount>0</insurance_discount>
+			<tradein_discount>100000</tradein_discount>
+			<optional_discount>0</optional_discount>
+			<max_discount>369599</max_discount>
+			<currency>RUR</currency>
+			<vin>Y4K86C2ZXTB953454</vin>
+			<description />
+			<images />
+			<multiposting>
+				<classifieds>autoru,avito</classifieds>
+			</multiposting>
+		<url>https://belgee-orenburg.ru/cars/belgee-x50-plus-15-amt-147-hp-active-4wd-silver-2026/</url></car>
+		<car>
 			<unique_id>839552c4f4cb722c92d36ef282a95bd6</unique_id>
 			<mark_id>Belgee</mark_id>
 			<folder_id>X50+</folder_id>
@@ -129,18 +213,18 @@
 			</multiposting>
 		<url>https://belgee-orenburg.ru/cars/belgee-x50-plus-15-amt-147-hp-prestige-white-2026/</url></car>
 		<car>
-			<unique_id>691955a58b4df7c69280fa5eb7c140fd</unique_id>
+			<unique_id>ca5e9d87a335396f4bbfa1eef86276ec</unique_id>
 			<mark_id>Belgee</mark_id>
 			<folder_id>X50+</folder_id>
 			<modification_id>1.5 AMT (147 л.с.)</modification_id>
 			<complectation_name>Престиж</complectation_name>
 			<body_type>Внедорожник</body_type>
 			<wheel>левый</wheel>
-			<color>Серый</color>
+			<color>Белый</color>
 			<metallic>да</metallic>
 			<availability>в наличии</availability>
 			<custom>растаможен</custom>
-			<run>7</run>
+			<run>5</run>
 			<year>2026</year>
 			<price>2699990</price>
 			<credit_discount>100000</credit_discount>
@@ -149,48 +233,41 @@
 			<optional_discount>0</optional_discount>
 			<max_discount>399999</max_discount>
 			<currency>RUR</currency>
-			<vin>Y4K86C2Z4TB951246</vin>
+			<vin>Y4K86C2Z9TB954286</vin>
 			<description />
-			<images>
-				<image>https://photo.toyotasever.ru/Y4K86C2Z4TB951246/ad7fe4691518efa27ec895ac9942f0e5.jpeg</image>
-				<image>https://photo.toyotasever.ru/Y4K86C2Z4TB951246/b780f819f2fedc28df10d316f155e3fe.jpeg</image>
-				<image>https://photo.toyotasever.ru/Y4K86C2Z4TB951246/d4d8916f83a2ee220a9d3754ce9dd62f.jpeg</image>
-				<image>https://photo.toyotasever.ru/Y4K86C2Z4TB951246/6318811c62d2a29fc1ad3cdba788246a.jpeg</image>
-				<image>https://photo.toyotasever.ru/Y4K86C2Z4TB951246/c3dd345bc1d55baa8bdbcfc8eddf721b.jpeg</image>
-				<image>https://photo.toyotasever.ru/Y4K86C2Z4TB951246/a3d684535872c5ce72a4df81f5beafd1.jpeg</image>
-				<image>https://photo.toyotasever.ru/Y4K86C2Z4TB951246/f7e4d498f94e95386ab15a6e1c733d77.jpeg</image>
-				<image>https://photo.toyotasever.ru/Y4K86C2Z4TB951246/5e6728d1deaeb138c4a235c4a3510092.jpeg</image>
-				<image>https://photo.toyotasever.ru/Y4K86C2Z4TB951246/7279bf22a44cca72711ba50653f48ecc.jpeg</image>
-				<image>https://photo.toyotasever.ru/Y4K86C2Z4TB951246/374a5cb9636e48ccc42de5fe433c6d31.jpeg</image>
-				<image>https://photo.toyotasever.ru/Y4K86C2Z4TB951246/0b225ff705ec4aa803c72a1c9930de48.jpeg</image>
-				<image>https://photo.toyotasever.ru/Y4K86C2Z4TB951246/0b0831086b86dae8243ade007f00feef.jpeg</image>
-				<image>https://photo.toyotasever.ru/Y4K86C2Z4TB951246/2c78c2dd51fdd049b4efae055f38d145.jpeg</image>
-				<image>https://photo.toyotasever.ru/Y4K86C2Z4TB951246/2ecc3e16447a0d84a97e084b97175ccc.jpeg</image>
-				<image>https://photo.toyotasever.ru/Y4K86C2Z4TB951246/74dd197fc3e5f5c80d8bf7b92f641871.jpeg</image>
-				<image>https://photo.toyotasever.ru/Y4K86C2Z4TB951246/0985d60569ce595a427780fc520987f9.jpeg</image>
-				<image>https://photo.toyotasever.ru/Y4K86C2Z4TB951246/9dbf5735a3ba9d2d68986df45f30e4f2.jpeg</image>
-				<image>https://photo.toyotasever.ru/Y4K86C2Z4TB951246/7353d358782790c455f0818aa1bbc27f.jpeg</image>
-				<image>https://photo.toyotasever.ru/Y4K86C2Z4TB951246/339342746f86076a4cd76d1b58720d51.jpeg</image>
-				<image>https://photo.toyotasever.ru/Y4K86C2Z4TB951246/68ec8155dc8d4141197544fa449c4d49.jpeg</image>
-				<image>https://photo.toyotasever.ru/Y4K86C2Z4TB951246/a68bfa2dc00677f311839f7b4d390334.jpeg</image>
-				<image>https://photo.toyotasever.ru/Y4K86C2Z4TB951246/6e52fcf00e40d7016c4ba398b5419a5e.jpeg</image>
-				<image>https://photo.toyotasever.ru/Y4K86C2Z4TB951246/515e5744c261129218be3a1919355884.jpeg</image>
-				<image>https://photo.toyotasever.ru/Y4K86C2Z4TB951246/c0e6017b5b7ae69b60c4ec96fe97f495.jpeg</image>
-				<image>https://photo.toyotasever.ru/Y4K86C2Z4TB951246/4d0bcc4831e1ec94aa40f2135aa3f48c.jpeg</image>
-				<image>https://photo.toyotasever.ru/Y4K86C2Z4TB951246/5a8103116c8771143864064f96c4b73d.jpeg</image>
-				<image>https://photo.toyotasever.ru/Y4K86C2Z4TB951246/c730c9f103b029ee0becf744e292bb9b.jpeg</image>
-				<image>https://photo.toyotasever.ru/Y4K86C2Z4TB951246/ae07e75dc758a3a0c78cc2bf10c82d22.jpeg</image>
-				<image>https://photo.toyotasever.ru/Y4K86C2Z4TB951246/f016aacdb676cca39dae7351e8492d16.jpeg</image>
-				<image>https://photo.toyotasever.ru/Y4K86C2Z4TB951246/e134d6cfb06b2a86f1569fe8446a2841.jpeg</image>
-				<image>https://photo.toyotasever.ru/Y4K86C2Z4TB951246/65dd0e656e715a1da27545d6cbd87820.jpeg</image>
-				<image>https://photo.toyotasever.ru/Y4K86C2Z4TB951246/64b5bbf195d94a861dd63038a8192113.jpeg</image>
-				<image>https://photo.toyotasever.ru/Y4K86C2Z4TB951246/3ef57d7f9b57c7b3fe095b5ce321cdbd.jpeg</image>
-				<image>https://photo.toyotasever.ru/Y4K86C2Z4TB951246/40bedc707396c00dc20369b449a5cab4.jpeg</image>
-			</images>
+			<images />
 			<multiposting>
 				<classifieds>autoru,avito</classifieds>
 			</multiposting>
-		<url>https://belgee-orenburg.ru/cars/belgee-x50-plus-15-amt-147-hp-prestige-grey-2026/</url></car>
+		<url>https://belgee-orenburg.ru/cars/belgee-x50-plus-15-amt-147-hp-prestige-white-2026/</url></car>
+		<car>
+			<unique_id>e1a729b65d57ceb7fd53380ad6dce77a</unique_id>
+			<mark_id>Belgee</mark_id>
+			<folder_id>X50+</folder_id>
+			<modification_id>1.5 AMT (147 л.с.)</modification_id>
+			<complectation_name>Престиж</complectation_name>
+			<body_type>Внедорожник</body_type>
+			<wheel>левый</wheel>
+			<color>Белый</color>
+			<metallic>да</metallic>
+			<availability>в наличии</availability>
+			<custom>растаможен</custom>
+			<run>6</run>
+			<year>2026</year>
+			<price>2699990</price>
+			<credit_discount>100000</credit_discount>
+			<insurance_discount>0</insurance_discount>
+			<tradein_discount>100000</tradein_discount>
+			<optional_discount>0</optional_discount>
+			<max_discount>399999</max_discount>
+			<currency>RUR</currency>
+			<vin>Y4K86C2Z1TB954203</vin>
+			<description />
+			<images />
+			<multiposting>
+				<classifieds>autoru,avito</classifieds>
+			</multiposting>
+		<url>https://belgee-orenburg.ru/cars/belgee-x50-plus-15-amt-147-hp-prestige-white-2026/</url></car>
 		<car>
 			<unique_id>923b9ca835a1cab211991d2cece4fad6</unique_id>
 			<mark_id>Belgee</mark_id>
@@ -318,6 +395,69 @@
 			</multiposting>
 		<url>https://belgee-orenburg.ru/cars/belgee-x50-plus-15-amt-147-hp-prestige-grey-2026/</url></car>
 		<car>
+			<unique_id>691955a58b4df7c69280fa5eb7c140fd</unique_id>
+			<mark_id>Belgee</mark_id>
+			<folder_id>X50+</folder_id>
+			<modification_id>1.5 AMT (147 л.с.)</modification_id>
+			<complectation_name>Престиж</complectation_name>
+			<body_type>Внедорожник</body_type>
+			<wheel>левый</wheel>
+			<color>Серый</color>
+			<metallic>да</metallic>
+			<availability>в наличии</availability>
+			<custom>растаможен</custom>
+			<run>7</run>
+			<year>2026</year>
+			<price>2699990</price>
+			<credit_discount>100000</credit_discount>
+			<insurance_discount>0</insurance_discount>
+			<tradein_discount>100000</tradein_discount>
+			<optional_discount>0</optional_discount>
+			<max_discount>399999</max_discount>
+			<currency>RUR</currency>
+			<vin>Y4K86C2Z4TB951246</vin>
+			<description />
+			<images>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z4TB951246/ad7fe4691518efa27ec895ac9942f0e5.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z4TB951246/b780f819f2fedc28df10d316f155e3fe.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z4TB951246/d4d8916f83a2ee220a9d3754ce9dd62f.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z4TB951246/6318811c62d2a29fc1ad3cdba788246a.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z4TB951246/c3dd345bc1d55baa8bdbcfc8eddf721b.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z4TB951246/a3d684535872c5ce72a4df81f5beafd1.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z4TB951246/f7e4d498f94e95386ab15a6e1c733d77.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z4TB951246/5e6728d1deaeb138c4a235c4a3510092.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z4TB951246/7279bf22a44cca72711ba50653f48ecc.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z4TB951246/374a5cb9636e48ccc42de5fe433c6d31.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z4TB951246/0b225ff705ec4aa803c72a1c9930de48.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z4TB951246/0b0831086b86dae8243ade007f00feef.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z4TB951246/2c78c2dd51fdd049b4efae055f38d145.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z4TB951246/2ecc3e16447a0d84a97e084b97175ccc.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z4TB951246/74dd197fc3e5f5c80d8bf7b92f641871.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z4TB951246/0985d60569ce595a427780fc520987f9.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z4TB951246/9dbf5735a3ba9d2d68986df45f30e4f2.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z4TB951246/7353d358782790c455f0818aa1bbc27f.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z4TB951246/339342746f86076a4cd76d1b58720d51.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z4TB951246/68ec8155dc8d4141197544fa449c4d49.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z4TB951246/a68bfa2dc00677f311839f7b4d390334.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z4TB951246/6e52fcf00e40d7016c4ba398b5419a5e.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z4TB951246/515e5744c261129218be3a1919355884.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z4TB951246/c0e6017b5b7ae69b60c4ec96fe97f495.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z4TB951246/4d0bcc4831e1ec94aa40f2135aa3f48c.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z4TB951246/5a8103116c8771143864064f96c4b73d.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z4TB951246/c730c9f103b029ee0becf744e292bb9b.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z4TB951246/ae07e75dc758a3a0c78cc2bf10c82d22.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z4TB951246/f016aacdb676cca39dae7351e8492d16.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z4TB951246/e134d6cfb06b2a86f1569fe8446a2841.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z4TB951246/65dd0e656e715a1da27545d6cbd87820.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z4TB951246/64b5bbf195d94a861dd63038a8192113.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z4TB951246/3ef57d7f9b57c7b3fe095b5ce321cdbd.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z4TB951246/40bedc707396c00dc20369b449a5cab4.jpeg</image>
+			</images>
+			<multiposting>
+				<classifieds>autoru,avito</classifieds>
+			</multiposting>
+		<url>https://belgee-orenburg.ru/cars/belgee-x50-plus-15-amt-147-hp-prestige-grey-2026/</url></car>
+		<car>
 			<unique_id>b2410bddba4e80dee0378fd0f7ccd19b</unique_id>
 			<mark_id>Belgee</mark_id>
 			<folder_id>X50+</folder_id>
@@ -392,7 +532,7 @@
 			<metallic>да</metallic>
 			<availability>в наличии</availability>
 			<custom>растаможен</custom>
-			<run>6</run>
+			<run>7</run>
 			<year>2026</year>
 			<price>2699990</price>
 			<credit_discount>100000</credit_discount>
@@ -443,6 +583,90 @@
 				<classifieds>autoru,avito</classifieds>
 			</multiposting>
 		<url>https://belgee-orenburg.ru/cars/belgee-x50-plus-15-amt-147-hp-prestige-grey-2026/</url></car>
+		<car>
+			<unique_id>5dedfa7fbf80d86e9898b7af3fb520fc</unique_id>
+			<mark_id>Belgee</mark_id>
+			<folder_id>X50+</folder_id>
+			<modification_id>1.5 AMT (147 л.с.)</modification_id>
+			<complectation_name>Престиж</complectation_name>
+			<body_type>Внедорожник</body_type>
+			<wheel>левый</wheel>
+			<color>Серый</color>
+			<metallic>да</metallic>
+			<availability>в наличии</availability>
+			<custom>растаможен</custom>
+			<run>6</run>
+			<year>2026</year>
+			<price>2699990</price>
+			<credit_discount>100000</credit_discount>
+			<insurance_discount>0</insurance_discount>
+			<tradein_discount>100000</tradein_discount>
+			<optional_discount>0</optional_discount>
+			<max_discount>399999</max_discount>
+			<currency>RUR</currency>
+			<vin>Y4K86C2Z2TB951004</vin>
+			<description />
+			<images />
+			<multiposting>
+				<classifieds>autoru,avito</classifieds>
+			</multiposting>
+		<url>https://belgee-orenburg.ru/cars/belgee-x50-plus-15-amt-147-hp-prestige-grey-2026/</url></car>
+		<car>
+			<unique_id>fcf5bd178ecf2824911b93ca8c1daa4a</unique_id>
+			<mark_id>Belgee</mark_id>
+			<folder_id>X50+</folder_id>
+			<modification_id>1.5 AMT (147 л.с.)</modification_id>
+			<complectation_name>Стиль</complectation_name>
+			<body_type>Внедорожник</body_type>
+			<wheel>левый</wheel>
+			<color>Серый</color>
+			<metallic>да</metallic>
+			<availability>в наличии</availability>
+			<custom>растаможен</custom>
+			<run>5</run>
+			<year>2026</year>
+			<price>2509990</price>
+			<credit_discount>100000</credit_discount>
+			<insurance_discount>0</insurance_discount>
+			<tradein_discount>100000</tradein_discount>
+			<optional_discount>0</optional_discount>
+			<max_discount>384799</max_discount>
+			<currency>RUR</currency>
+			<vin>Y4K86C2ZXTB953535</vin>
+			<description />
+			<images />
+			<multiposting>
+				<classifieds>autoru,avito</classifieds>
+			</multiposting>
+		<url>https://belgee-orenburg.ru/cars/belgee-x50-plus-15-amt-147-hp-style-grey-2026/</url></car>
+		<car>
+			<unique_id>59d05f1194763d3b8d7bd2d9d8ad39c0</unique_id>
+			<mark_id>Belgee</mark_id>
+			<folder_id>X50+</folder_id>
+			<modification_id>1.5 AMT (147 л.с.)</modification_id>
+			<complectation_name>Стиль</complectation_name>
+			<body_type>Внедорожник</body_type>
+			<wheel>левый</wheel>
+			<color>Серый</color>
+			<metallic>да</metallic>
+			<availability>в наличии</availability>
+			<custom>растаможен</custom>
+			<run>6</run>
+			<year>2026</year>
+			<price>2509990</price>
+			<credit_discount>100000</credit_discount>
+			<insurance_discount>0</insurance_discount>
+			<tradein_discount>100000</tradein_discount>
+			<optional_discount>0</optional_discount>
+			<max_discount>384799</max_discount>
+			<currency>RUR</currency>
+			<vin>Y4K86C2Z8TB953792</vin>
+			<description />
+			<images />
+			<multiposting>
+				<classifieds>autoru,avito</classifieds>
+			</multiposting>
+		<url>https://belgee-orenburg.ru/cars/belgee-x50-plus-15-amt-147-hp-style-grey-2026/</url></car>
 		<car>
 			<unique_id>8331c0b8f4507ec592e27eca3a756914</unique_id>
 			<mark_id>Belgee</mark_id>
@@ -509,6 +733,82 @@
 				<classifieds>autoru,avito</classifieds>
 			</multiposting>
 		<url>https://belgee-orenburg.ru/cars/belgee-x70-i-facelift-15-amt-150-hp-4wd-prestige-white-2026/</url></car>
+		<car>
+			<unique_id>1ec930baa1294027a5a8242054047b9c</unique_id>
+			<mark_id>Belgee</mark_id>
+			<folder_id>X70, I Рестайлинг</folder_id>
+			<modification_id>1.5 AT (150 л.с.)</modification_id>
+			<complectation_name>Стиль</complectation_name>
+			<body_type>Внедорожник</body_type>
+			<wheel>левый</wheel>
+			<color>Белый</color>
+			<metallic>да</metallic>
+			<availability>в наличии</availability>
+			<custom>растаможен</custom>
+			<run>6</run>
+			<year>2026</year>
+			<price>2745990</price>
+			<credit_discount>100000</credit_discount>
+			<insurance_discount>0</insurance_discount>
+			<tradein_discount>80000</tradein_discount>
+			<optional_discount>0</optional_discount>
+			<max_discount>231320</max_discount>
+			<currency>RUR</currency>
+			<vin>Y4K8722Z7TB322488</vin>
+			<description>❗❗❗❗ЛУЧШИЕ УCЛOВИЯ ПОKУПKИ AВТОМOБИЛЯ BELGEE❗❗❗❗
+
+Официальный дилер BELGEE - Партнер-Авто Оренбург
+Мы сделаем Вам самые лучшие условия на покупку нового автомобиля BELGEE X70 Стиль
+
+ Наш адрес: г. Оренбург, Загородное шоссе, зд. 13/2
+
+ГАРАНТИЯ
+⚡⚡ до 5 лет или до 150 000 км! Надежность, проверенная временем ⚡⚡
+⚡⚡ работы в ТО 1 – 5 по цене 1р. при покупке нового автомобиля ⚡⚡
+⚡⚡ дарим услугу «Шинный отель» при покупке нового автомобиля ⚡⚡</description>
+			<images />
+			<multiposting>
+				<classifieds>autoru,avito</classifieds>
+			</multiposting>
+		<url>https://belgee-orenburg.ru/cars/belgee-x70-i-facelift-15-at-150-hp-style-white-2026/</url></car>
+		<car>
+			<unique_id>006a8973896572b218ad36b762b455b4</unique_id>
+			<mark_id>Belgee</mark_id>
+			<folder_id>X70, I Рестайлинг</folder_id>
+			<modification_id>1.5 AT (150 л.с.)</modification_id>
+			<complectation_name>Стиль</complectation_name>
+			<body_type>Внедорожник</body_type>
+			<wheel>левый</wheel>
+			<color>Черный</color>
+			<metallic>нет</metallic>
+			<availability>в наличии</availability>
+			<custom>растаможен</custom>
+			<run>6</run>
+			<year>2026</year>
+			<price>2745990</price>
+			<credit_discount>100000</credit_discount>
+			<insurance_discount>0</insurance_discount>
+			<tradein_discount>80000</tradein_discount>
+			<optional_discount>0</optional_discount>
+			<max_discount>231320</max_discount>
+			<currency>RUR</currency>
+			<vin>Y4K8722Z4VB300659</vin>
+			<description>❗❗❗❗ЛУЧШИЕ УCЛOВИЯ ПОKУПKИ AВТОМOБИЛЯ BELGEE❗❗❗❗
+
+Официальный дилер BELGEE - Партнер-Авто Оренбург
+Мы сделаем Вам самые лучшие условия на покупку нового автомобиля BELGEE X70 Стиль
+
+ Наш адрес: г. Оренбург, Загородное шоссе, зд. 13/2
+
+ГАРАНТИЯ
+⚡⚡ до 5 лет или до 150 000 км! Надежность, проверенная временем ⚡⚡
+⚡⚡ работы в ТО 1 – 5 по цене 1р. при покупке нового автомобиля ⚡⚡
+⚡⚡ дарим услугу «Шинный отель» при покупке нового автомобиля ⚡⚡</description>
+			<images />
+			<multiposting>
+				<classifieds>autoru,avito</classifieds>
+			</multiposting>
+		<url>https://belgee-orenburg.ru/cars/belgee-x70-i-facelift-15-at-150-hp-style-black-2026/</url></car>
 		<car>
 			<unique_id>7bb1d8202f3b3d328a052892e08bf5af</unique_id>
 			<mark_id>Belgee</mark_id>
