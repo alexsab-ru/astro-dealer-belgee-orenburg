@@ -26,13 +26,37 @@
     <vehicle_type>car_truck</vehicle_type>
   </item>
   <item>
+    <id>Y4K86C2Z0VB901981</id>
+    <link>https://belgee-orenburg.ru/cars/belgee-x50-plus-15-amt-147-hp-style-silver-2026/</link>
+    <brand>Belgee</brand>
+    <model>X50+</model>
+    <year>2026</year>
+    <title>Belgee X50+ Стиль 2026</title>
+    <image_link>https://img.upspace.ru/cars/belgee-orenburg.ru/new/Y4K86C2Z0VB901981/0/full.webp?v=e6343c4de895</image_link>
+    <price>2509990 RUB</price>
+    <sale_price>2125191 RUB</sale_price>
+    <min_price>2125191 RUB</min_price>
+    <max_price>2509990 RUB</max_price>
+    <state_of_vehicle>new</state_of_vehicle>
+    <description>Автомобиль Belgee X50+, Стиль, 1.5 AMT (147 л.с.), 2026 г.</description>
+    <exterior_color>СЕРЕБРИСТЫЙ</exterior_color>
+    <mileage>
+      <value>6</value>
+      <unit>KM</unit>
+    </mileage>
+    <body_style>suv</body_style>
+    <vin>Y4K86C2Z0VB901981</vin>
+    <availability>в наличии</availability>
+    <vehicle_type>car_truck</vehicle_type>
+  </item>
+  <item>
     <id>Y4K86C2Z1TB954203</id>
     <link>https://belgee-orenburg.ru/cars/belgee-x50-plus-15-amt-147-hp-prestige-white-2026/</link>
     <brand>Belgee</brand>
     <model>X50+</model>
     <year>2026</year>
     <title>Belgee X50+ Престиж 2026</title>
-    <image_link>https://img.upspace.ru/cars/belgee-orenburg.ru/new/Y4K86C2Z0TB951339/0/full.webp?v=9ab7bd6dde42</image_link>
+    <image_link>https://img.upspace.ru/cars/belgee-orenburg.ru/new/Y4K86C2Z1TB954203/0/full.webp?v=2c997cd21f60</image_link>
     <price>2699990 RUB</price>
     <sale_price>2299991 RUB</sale_price>
     <min_price>2299991 RUB</min_price>
@@ -46,6 +70,30 @@
     </mileage>
     <body_style>suv</body_style>
     <vin>Y4K86C2Z1TB954203</vin>
+    <availability>в наличии</availability>
+    <vehicle_type>car_truck</vehicle_type>
+  </item>
+  <item>
+    <id>Y4K86C2Z1VB901892</id>
+    <link>https://belgee-orenburg.ru/cars/belgee-x50-plus-15-amt-147-hp-style-white-2026/</link>
+    <brand>Belgee</brand>
+    <model>X50+</model>
+    <year>2026</year>
+    <title>Belgee X50+ Стиль 2026</title>
+    <image_link>https://img.upspace.ru/cars/belgee-orenburg.ru/new/Y4K86C2Z1VB901892/0/full.webp?v=fee0b82caa9c</image_link>
+    <price>2509990 RUB</price>
+    <sale_price>2125191 RUB</sale_price>
+    <min_price>2125191 RUB</min_price>
+    <max_price>2509990 RUB</max_price>
+    <state_of_vehicle>new</state_of_vehicle>
+    <description>Автомобиль Belgee X50+, Стиль, 1.5 AMT (147 л.с.), 2026 г.</description>
+    <exterior_color>Белый</exterior_color>
+    <mileage>
+      <value>6</value>
+      <unit>KM</unit>
+    </mileage>
+    <body_style>suv</body_style>
+    <vin>Y4K86C2Z1VB901892</vin>
     <availability>в наличии</availability>
     <vehicle_type>car_truck</vehicle_type>
   </item>
@@ -80,7 +128,7 @@
     <model>X50+</model>
     <year>2026</year>
     <title>Belgee X50+ Престиж 2026</title>
-    <image_link>https://img.upspace.ru/cars/belgee-orenburg.ru/new/Y4K86C2Z2TB950368/0/full.webp?v=a17010056a6e</image_link>
+    <image_link>https://img.upspace.ru/cars/belgee-orenburg.ru/new/Y4K86C2Z2TB951004/0/full.webp?v=37233d173d1e</image_link>
     <price>2699990 RUB</price>
     <sale_price>2299991 RUB</sale_price>
     <min_price>2299991 RUB</min_price>
@@ -94,6 +142,30 @@
     </mileage>
     <body_style>suv</body_style>
     <vin>Y4K86C2Z2TB951004</vin>
+    <availability>в наличии</availability>
+    <vehicle_type>car_truck</vehicle_type>
+  </item>
+  <item>
+    <id>Y4K86C2Z3VB901893</id>
+    <link>https://belgee-orenburg.ru/cars/belgee-x50-plus-15-amt-147-hp-style-white-2026/</link>
+    <brand>Belgee</brand>
+    <model>X50+</model>
+    <year>2026</year>
+    <title>Belgee X50+ Стиль 2026</title>
+    <image_link>https://img.upspace.ru/cars/belgee-orenburg.ru/new/Y4K86C2Z3VB901893/0/full.webp?v=14f64b745adf</image_link>
+    <price>2509990 RUB</price>
+    <sale_price>2125191 RUB</sale_price>
+    <min_price>2125191 RUB</min_price>
+    <max_price>2509990 RUB</max_price>
+    <state_of_vehicle>new</state_of_vehicle>
+    <description>Автомобиль Belgee X50+, Стиль, 1.5 AMT (147 л.с.), 2026 г.</description>
+    <exterior_color>Белый</exterior_color>
+    <mileage>
+      <value>6</value>
+      <unit>KM</unit>
+    </mileage>
+    <body_style>suv</body_style>
+    <vin>Y4K86C2Z3VB901893</vin>
     <availability>в наличии</availability>
     <vehicle_type>car_truck</vehicle_type>
   </item>
@@ -146,13 +218,61 @@
     <vehicle_type>car_truck</vehicle_type>
   </item>
   <item>
+    <id>Y4K86C2Z6TB953399</id>
+    <link>https://belgee-orenburg.ru/cars/belgee-x50-plus-15-amt-147-hp-active-4wd-white-2026/</link>
+    <brand>Belgee</brand>
+    <model>X50+</model>
+    <year>2026</year>
+    <title>Belgee X50+ Актив 2026</title>
+    <image_link>https://img.upspace.ru/cars/belgee-orenburg.ru/new/Y4K86C2Z6TB953399/0/full.webp?v=ceaabc9d8066</image_link>
+    <price>2319990 RUB</price>
+    <sale_price>1950391 RUB</sale_price>
+    <min_price>1950391 RUB</min_price>
+    <max_price>2319990 RUB</max_price>
+    <state_of_vehicle>new</state_of_vehicle>
+    <description>Автомобиль Belgee X50+, Актив, 1.5 AMT (147 л.с.), 2026 г.</description>
+    <exterior_color>Белый</exterior_color>
+    <mileage>
+      <value>6</value>
+      <unit>KM</unit>
+    </mileage>
+    <body_style>suv</body_style>
+    <vin>Y4K86C2Z6TB953399</vin>
+    <availability>в наличии</availability>
+    <vehicle_type>car_truck</vehicle_type>
+  </item>
+  <item>
+    <id>Y4K86C2Z8TB953792</id>
+    <link>https://belgee-orenburg.ru/cars/belgee-x50-plus-15-amt-147-hp-style-grey-2026/</link>
+    <brand>Belgee</brand>
+    <model>X50+</model>
+    <year>2026</year>
+    <title>Belgee X50+ Стиль 2026</title>
+    <image_link>https://img.upspace.ru/cars/belgee-orenburg.ru/new/Y4K86C2Z8TB953792/0/full.webp?v=2158c3b7ac39</image_link>
+    <price>2509990 RUB</price>
+    <sale_price>2125191 RUB</sale_price>
+    <min_price>2125191 RUB</min_price>
+    <max_price>2509990 RUB</max_price>
+    <state_of_vehicle>new</state_of_vehicle>
+    <description>Автомобиль Belgee X50+, Стиль, 1.5 AMT (147 л.с.), 2026 г.</description>
+    <exterior_color>СЕРЫЙ</exterior_color>
+    <mileage>
+      <value>7</value>
+      <unit>KM</unit>
+    </mileage>
+    <body_style>suv</body_style>
+    <vin>Y4K86C2Z8TB953792</vin>
+    <availability>в наличии</availability>
+    <vehicle_type>car_truck</vehicle_type>
+  </item>
+  <item>
     <id>Y4K86C2Z9TB954286</id>
     <link>https://belgee-orenburg.ru/cars/belgee-x50-plus-15-amt-147-hp-prestige-white-2026/</link>
     <brand>Belgee</brand>
     <model>X50+</model>
     <year>2026</year>
     <title>Belgee X50+ Престиж 2026</title>
-    <image_link>https://img.upspace.ru/cars/belgee-orenburg.ru/new/Y4K86C2Z5TB950249/0/full.webp?v=c9b4a2abc728</image_link>
+    <image_link>https://img.upspace.ru/cars/belgee-orenburg.ru/new/Y4K86C2Z9TB954286/0/full.webp?v=879798a3b0c4</image_link>
     <price>2699990 RUB</price>
     <sale_price>2299991 RUB</sale_price>
     <min_price>2299991 RUB</min_price>
@@ -194,6 +314,30 @@
     <vehicle_type>car_truck</vehicle_type>
   </item>
   <item>
+    <id>Y4K86C2ZXTB953535</id>
+    <link>https://belgee-orenburg.ru/cars/belgee-x50-plus-15-amt-147-hp-style-grey-2026/</link>
+    <brand>Belgee</brand>
+    <model>X50+</model>
+    <year>2026</year>
+    <title>Belgee X50+ Стиль 2026</title>
+    <image_link>https://img.upspace.ru/cars/belgee-orenburg.ru/new/Y4K86C2ZXTB953535/0/full.webp?v=64e5e8699101</image_link>
+    <price>2509990 RUB</price>
+    <sale_price>2125191 RUB</sale_price>
+    <min_price>2125191 RUB</min_price>
+    <max_price>2509990 RUB</max_price>
+    <state_of_vehicle>new</state_of_vehicle>
+    <description>Автомобиль Belgee X50+, Стиль, 1.5 AMT (147 л.с.), 2026 г.</description>
+    <exterior_color>СЕРЫЙ</exterior_color>
+    <mileage>
+      <value>6</value>
+      <unit>KM</unit>
+    </mileage>
+    <body_style>suv</body_style>
+    <vin>Y4K86C2ZXTB953535</vin>
+    <availability>в наличии</availability>
+    <vehicle_type>car_truck</vehicle_type>
+  </item>
+  <item>
     <id>Y4K8722D6TB320512</id>
     <link>https://belgee-orenburg.ru/cars/belgee-x70-i-facelift-15-amt-150-hp-4wd-style-basalt-gray-2026/</link>
     <brand>Belgee</brand>
@@ -214,6 +358,54 @@
     </mileage>
     <body_style>suv</body_style>
     <vin>Y4K8722D6TB320512</vin>
+    <availability>в наличии</availability>
+    <vehicle_type>car_truck</vehicle_type>
+  </item>
+  <item>
+    <id>Y4K8722Z7TB322488</id>
+    <link>https://belgee-orenburg.ru/cars/belgee-x70-i-facelift-15-at-150-hp-style-white-2026/</link>
+    <brand>Belgee</brand>
+    <model>X70, I Рестайлинг</model>
+    <year>2026</year>
+    <title>Belgee X70, I Рестайлинг Стиль 2026</title>
+    <image_link>https://img.upspace.ru/cars/belgee-orenburg.ru/new/Y4K8722Z7TB322488/0/full.webp?v=267b89e91a2e</image_link>
+    <price>2745990 RUB</price>
+    <sale_price>2514670 RUB</sale_price>
+    <min_price>2514670 RUB</min_price>
+    <max_price>2745990 RUB</max_price>
+    <state_of_vehicle>new</state_of_vehicle>
+    <description>Автомобиль Belgee X70, I Рестайлинг, Стиль, 1.5 AT (150 л.с.), 2026 г.</description>
+    <exterior_color>Белый</exterior_color>
+    <mileage>
+      <value>7</value>
+      <unit>KM</unit>
+    </mileage>
+    <body_style>suv</body_style>
+    <vin>Y4K8722Z7TB322488</vin>
+    <availability>в наличии</availability>
+    <vehicle_type>car_truck</vehicle_type>
+  </item>
+  <item>
+    <id>Y4K8722Z8TB322600</id>
+    <link>https://belgee-orenburg.ru/cars/belgee-x70-i-facelift-15-at-150-hp-style-white-2026/</link>
+    <brand>Belgee</brand>
+    <model>X70, I Рестайлинг</model>
+    <year>2026</year>
+    <title>Belgee X70, I Рестайлинг Стиль 2026</title>
+    <image_link>https://img.upspace.ru/cars/belgee-orenburg.ru/new/Y4K8722Z8TB322600/0/full.webp?v=c59ac11bcea1</image_link>
+    <price>2745990 RUB</price>
+    <sale_price>2514670 RUB</sale_price>
+    <min_price>2514670 RUB</min_price>
+    <max_price>2745990 RUB</max_price>
+    <state_of_vehicle>new</state_of_vehicle>
+    <description>Автомобиль Belgee X70, I Рестайлинг, Стиль, 1.5 AT (150 л.с.), 2026 г.</description>
+    <exterior_color>Белый</exterior_color>
+    <mileage>
+      <value>6</value>
+      <unit>KM</unit>
+    </mileage>
+    <body_style>suv</body_style>
+    <vin>Y4K8722Z8TB322600</vin>
     <availability>в наличии</availability>
     <vehicle_type>car_truck</vehicle_type>
   </item>
