@@ -217,71 +217,6 @@
 			</multiposting>
 		<url>https://belgee-orenburg.ru/cars/belgee-x50-plus-15-amt-147-hp-prestige-white-2026/</url></car>
 		<car>
-			<unique_id>e1a729b65d57ceb7fd53380ad6dce77a</unique_id>
-			<mark_id>Belgee</mark_id>
-			<folder_id>X50+</folder_id>
-			<modification_id>1.5 AMT (147 л.с.)</modification_id>
-			<complectation_name>Престиж</complectation_name>
-			<body_type>Внедорожник</body_type>
-			<wheel>левый</wheel>
-			<color>Белый</color>
-			<metallic>да</metallic>
-			<availability>в наличии</availability>
-			<custom>растаможен</custom>
-			<run>7</run>
-			<year>2026</year>
-			<price>2699990</price>
-			<credit_discount>100000</credit_discount>
-			<insurance_discount>0</insurance_discount>
-			<tradein_discount>100000</tradein_discount>
-			<optional_discount>0</optional_discount>
-			<max_discount>399999</max_discount>
-			<currency>RUR</currency>
-			<vin>Y4K86C2Z1TB954203</vin>
-			<description>Официальный дилер BELGEE - Партнер-Авто Оренбург
-Наш адрес: г. Оренбург, Загородное шоссе, зд. 13/2</description>
-			<images>
-				<image>https://photo.toyotasever.ru/Y4K86C2Z1TB954203/4bb5dc06425958e2565cbfd36311db0c.jpeg</image>
-				<image>https://photo.toyotasever.ru/Y4K86C2Z1TB954203/fe9644f2b1bab6c39a95f6d693bd42e8.jpeg</image>
-				<image>https://photo.toyotasever.ru/Y4K86C2Z1TB954203/a6f3bee11a389a64c3ec7851931da1ad.jpeg</image>
-				<image>https://photo.toyotasever.ru/Y4K86C2Z1TB954203/9d5a883ec5eb12ddf2da931bc9b6e5c0.jpeg</image>
-				<image>https://photo.toyotasever.ru/Y4K86C2Z1TB954203/5adf04ecdc1527f8da6688b90073cc7b.jpeg</image>
-				<image>https://photo.toyotasever.ru/Y4K86C2Z1TB954203/849abddf1a11017d9a680f6c0cb403d1.jpeg</image>
-				<image>https://photo.toyotasever.ru/Y4K86C2Z1TB954203/eca55d268f2e15be48e3733b3294eba1.jpeg</image>
-				<image>https://photo.toyotasever.ru/Y4K86C2Z1TB954203/acca3f356dffb8a257b786da514101b5.jpeg</image>
-				<image>https://photo.toyotasever.ru/Y4K86C2Z1TB954203/6af1780e74af67acd2a50a72a31afc14.jpeg</image>
-				<image>https://photo.toyotasever.ru/Y4K86C2Z1TB954203/d9f90bcac6a2c90b6c28849c33fe27b8.jpeg</image>
-				<image>https://photo.toyotasever.ru/Y4K86C2Z1TB954203/4c98b6b69c9ac6040f634fa08568cd23.jpeg</image>
-				<image>https://photo.toyotasever.ru/Y4K86C2Z1TB954203/4bc43d3e2d1b4e576ca678b344cedd93.jpeg</image>
-				<image>https://photo.toyotasever.ru/Y4K86C2Z1TB954203/29a1c1a35869c877a49d87e08c9fe498.jpeg</image>
-				<image>https://photo.toyotasever.ru/Y4K86C2Z1TB954203/bc69e22e102d01c673364bed6a00c1c5.jpeg</image>
-				<image>https://photo.toyotasever.ru/Y4K86C2Z1TB954203/023506e831e915238d616ef147b1234c.jpeg</image>
-				<image>https://photo.toyotasever.ru/Y4K86C2Z1TB954203/9c568721d5ec49c5e647690d13f0373e.jpeg</image>
-				<image>https://photo.toyotasever.ru/Y4K86C2Z1TB954203/70c55f8e27c9187b9ce9208d8cae12e1.jpeg</image>
-				<image>https://photo.toyotasever.ru/Y4K86C2Z1TB954203/7934a7f8fd59ffcecaa0274b2ad7ce43.jpeg</image>
-				<image>https://photo.toyotasever.ru/Y4K86C2Z1TB954203/8641b5bfd7275f2a4cabc517f7afe787.jpeg</image>
-				<image>https://photo.toyotasever.ru/Y4K86C2Z1TB954203/86810327fc3ec42f328902ee1504cb40.jpeg</image>
-				<image>https://photo.toyotasever.ru/Y4K86C2Z1TB954203/68861b66bfb7f4eb347e744a4d0d192f.jpeg</image>
-				<image>https://photo.toyotasever.ru/Y4K86C2Z1TB954203/9344ab480fa4010b13a40e5a10fa0c1a.jpeg</image>
-				<image>https://photo.toyotasever.ru/Y4K86C2Z1TB954203/a53e80e63e6a39756dfbce165c047e3f.jpeg</image>
-				<image>https://photo.toyotasever.ru/Y4K86C2Z1TB954203/ae648a459a02b44cf1f1475fc27b4dce.jpeg</image>
-				<image>https://photo.toyotasever.ru/Y4K86C2Z1TB954203/2914b0736405ac4e4c386c73c9f68853.jpeg</image>
-				<image>https://photo.toyotasever.ru/Y4K86C2Z1TB954203/b279bb0b606ef7ec2ec419082100ce7d.jpeg</image>
-				<image>https://photo.toyotasever.ru/Y4K86C2Z1TB954203/e402e46d35e6d638766e9c20f61d4907.jpeg</image>
-				<image>https://photo.toyotasever.ru/Y4K86C2Z1TB954203/6f9f9b3a5a90a5ded0eba1a497a53e37.jpeg</image>
-				<image>https://photo.toyotasever.ru/Y4K86C2Z1TB954203/8f3e56eda53c6c5003c908b157414d83.jpeg</image>
-				<image>https://photo.toyotasever.ru/Y4K86C2Z1TB954203/f67231d1cc195e32dbe5c9c82b0a0ec2.jpeg</image>
-				<image>https://photo.toyotasever.ru/Y4K86C2Z1TB954203/c9004a9bd95c088effafd44e9266b286.jpeg</image>
-				<image>https://photo.toyotasever.ru/Y4K86C2Z1TB954203/badb5e5f2372afc4af2a345b8948dfbe.jpeg</image>
-				<image>https://photo.toyotasever.ru/Y4K86C2Z1TB954203/fe7a5eff8b7bfd37410a5b1e1a1b87e7.jpeg</image>
-				<image>https://photo.toyotasever.ru/Y4K86C2Z1TB954203/bfc73345e8fa3660e2fb62dbc8335fec.jpeg</image>
-				<image>https://photo.toyotasever.ru/Y4K86C2Z1TB954203/d3e03f03d3e157a7f713fcc6be145755.jpeg</image>
-			</images>
-			<multiposting>
-				<classifieds>autoru,avito</classifieds>
-			</multiposting>
-		<url>https://belgee-orenburg.ru/cars/belgee-x50-plus-15-amt-147-hp-prestige-white-2026/</url></car>
-		<car>
 			<unique_id>ca5e9d87a335396f4bbfa1eef86276ec</unique_id>
 			<mark_id>Belgee</mark_id>
 			<folder_id>X50+</folder_id>
@@ -347,18 +282,18 @@
 			</multiposting>
 		<url>https://belgee-orenburg.ru/cars/belgee-x50-plus-15-amt-147-hp-prestige-white-2026/</url></car>
 		<car>
-			<unique_id>eab305bf295b429422d974e9a09a65d3</unique_id>
+			<unique_id>e1a729b65d57ceb7fd53380ad6dce77a</unique_id>
 			<mark_id>Belgee</mark_id>
 			<folder_id>X50+</folder_id>
 			<modification_id>1.5 AMT (147 л.с.)</modification_id>
 			<complectation_name>Престиж</complectation_name>
 			<body_type>Внедорожник</body_type>
 			<wheel>левый</wheel>
-			<color>Серебряный</color>
+			<color>Белый</color>
 			<metallic>да</metallic>
 			<availability>в наличии</availability>
 			<custom>растаможен</custom>
-			<run>6</run>
+			<run>7</run>
 			<year>2026</year>
 			<price>2699990</price>
 			<credit_discount>100000</credit_discount>
@@ -367,14 +302,50 @@
 			<optional_discount>0</optional_discount>
 			<max_discount>399999</max_discount>
 			<currency>RUR</currency>
-			<vin>Y4K86C2Z3VB901683</vin>
+			<vin>Y4K86C2Z1TB954203</vin>
 			<description>Официальный дилер BELGEE - Партнер-Авто Оренбург
 Наш адрес: г. Оренбург, Загородное шоссе, зд. 13/2</description>
-			<images />
+			<images>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z1TB954203/4bb5dc06425958e2565cbfd36311db0c.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z1TB954203/fe9644f2b1bab6c39a95f6d693bd42e8.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z1TB954203/a6f3bee11a389a64c3ec7851931da1ad.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z1TB954203/9d5a883ec5eb12ddf2da931bc9b6e5c0.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z1TB954203/5adf04ecdc1527f8da6688b90073cc7b.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z1TB954203/849abddf1a11017d9a680f6c0cb403d1.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z1TB954203/eca55d268f2e15be48e3733b3294eba1.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z1TB954203/acca3f356dffb8a257b786da514101b5.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z1TB954203/6af1780e74af67acd2a50a72a31afc14.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z1TB954203/d9f90bcac6a2c90b6c28849c33fe27b8.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z1TB954203/4c98b6b69c9ac6040f634fa08568cd23.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z1TB954203/4bc43d3e2d1b4e576ca678b344cedd93.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z1TB954203/29a1c1a35869c877a49d87e08c9fe498.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z1TB954203/bc69e22e102d01c673364bed6a00c1c5.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z1TB954203/023506e831e915238d616ef147b1234c.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z1TB954203/9c568721d5ec49c5e647690d13f0373e.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z1TB954203/70c55f8e27c9187b9ce9208d8cae12e1.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z1TB954203/7934a7f8fd59ffcecaa0274b2ad7ce43.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z1TB954203/8641b5bfd7275f2a4cabc517f7afe787.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z1TB954203/86810327fc3ec42f328902ee1504cb40.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z1TB954203/68861b66bfb7f4eb347e744a4d0d192f.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z1TB954203/9344ab480fa4010b13a40e5a10fa0c1a.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z1TB954203/a53e80e63e6a39756dfbce165c047e3f.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z1TB954203/ae648a459a02b44cf1f1475fc27b4dce.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z1TB954203/2914b0736405ac4e4c386c73c9f68853.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z1TB954203/b279bb0b606ef7ec2ec419082100ce7d.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z1TB954203/e402e46d35e6d638766e9c20f61d4907.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z1TB954203/6f9f9b3a5a90a5ded0eba1a497a53e37.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z1TB954203/8f3e56eda53c6c5003c908b157414d83.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z1TB954203/f67231d1cc195e32dbe5c9c82b0a0ec2.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z1TB954203/c9004a9bd95c088effafd44e9266b286.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z1TB954203/badb5e5f2372afc4af2a345b8948dfbe.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z1TB954203/fe7a5eff8b7bfd37410a5b1e1a1b87e7.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z1TB954203/bfc73345e8fa3660e2fb62dbc8335fec.jpeg</image>
+				<image>https://photo.toyotasever.ru/Y4K86C2Z1TB954203/d3e03f03d3e157a7f713fcc6be145755.jpeg</image>
+			</images>
 			<multiposting>
 				<classifieds>autoru,avito</classifieds>
 			</multiposting>
-		<url>https://belgee-orenburg.ru/cars/belgee-x50-plus-15-amt-147-hp-prestige-silver-2026/</url></car>
+		<url>https://belgee-orenburg.ru/cars/belgee-x50-plus-15-amt-147-hp-prestige-white-2026/</url></car>
 		<car>
 			<unique_id>6b34248a8719eac51ccac7c508aaeb49</unique_id>
 			<mark_id>Belgee</mark_id>
@@ -397,6 +368,35 @@
 			<max_discount>399999</max_discount>
 			<currency>RUR</currency>
 			<vin>Y4K86C2Z4VB901675</vin>
+			<description>Официальный дилер BELGEE - Партнер-Авто Оренбург
+Наш адрес: г. Оренбург, Загородное шоссе, зд. 13/2</description>
+			<images />
+			<multiposting>
+				<classifieds>autoru,avito</classifieds>
+			</multiposting>
+		<url>https://belgee-orenburg.ru/cars/belgee-x50-plus-15-amt-147-hp-prestige-silver-2026/</url></car>
+		<car>
+			<unique_id>eab305bf295b429422d974e9a09a65d3</unique_id>
+			<mark_id>Belgee</mark_id>
+			<folder_id>X50+</folder_id>
+			<modification_id>1.5 AMT (147 л.с.)</modification_id>
+			<complectation_name>Престиж</complectation_name>
+			<body_type>Внедорожник</body_type>
+			<wheel>левый</wheel>
+			<color>Серебряный</color>
+			<metallic>да</metallic>
+			<availability>в наличии</availability>
+			<custom>растаможен</custom>
+			<run>6</run>
+			<year>2026</year>
+			<price>2699990</price>
+			<credit_discount>100000</credit_discount>
+			<insurance_discount>0</insurance_discount>
+			<tradein_discount>100000</tradein_discount>
+			<optional_discount>0</optional_discount>
+			<max_discount>399999</max_discount>
+			<currency>RUR</currency>
+			<vin>Y4K86C2Z3VB901683</vin>
 			<description>Официальный дилер BELGEE - Партнер-Авто Оренбург
 Наш адрес: г. Оренбург, Загородное шоссе, зд. 13/2</description>
 			<images />
@@ -463,70 +463,6 @@
 				<image>https://photo.toyotasever.ru/Y4K86C2Z4TB951246/64b5bbf195d94a861dd63038a8192113.jpeg</image>
 				<image>https://photo.toyotasever.ru/Y4K86C2Z4TB951246/3ef57d7f9b57c7b3fe095b5ce321cdbd.jpeg</image>
 				<image>https://photo.toyotasever.ru/Y4K86C2Z4TB951246/40bedc707396c00dc20369b449a5cab4.jpeg</image>
-			</images>
-			<multiposting>
-				<classifieds>autoru,avito</classifieds>
-			</multiposting>
-		<url>https://belgee-orenburg.ru/cars/belgee-x50-plus-15-amt-147-hp-prestige-grey-2026/</url></car>
-		<car>
-			<unique_id>4c80df1473c2cee5afe3476b30acc80b</unique_id>
-			<mark_id>Belgee</mark_id>
-			<folder_id>X50+</folder_id>
-			<modification_id>1.5 AMT (147 л.с.)</modification_id>
-			<complectation_name>Престиж</complectation_name>
-			<body_type>Внедорожник</body_type>
-			<wheel>левый</wheel>
-			<color>Серый</color>
-			<metallic>да</metallic>
-			<availability>в наличии</availability>
-			<custom>растаможен</custom>
-			<run>8</run>
-			<year>2026</year>
-			<price>2699990</price>
-			<credit_discount>100000</credit_discount>
-			<insurance_discount>0</insurance_discount>
-			<tradein_discount>100000</tradein_discount>
-			<optional_discount>0</optional_discount>
-			<max_discount>399999</max_discount>
-			<currency>RUR</currency>
-			<vin>Y4K86C2Z2TB950368</vin>
-			<description>Официальный дилер BELGEE - Партнер-Авто Оренбург
-Наш адрес: г. Оренбург, Загородное шоссе, зд. 13/2</description>
-			<images>
-				<image>https://photo.toyotasever.ru/Y4K86C2Z2TB950368/649e80035638142b664455a00a6164c9.jpeg</image>
-				<image>https://photo.toyotasever.ru/Y4K86C2Z2TB950368/f74e6f926143f63236be4f82c4d0b2b7.jpeg</image>
-				<image>https://photo.toyotasever.ru/Y4K86C2Z2TB950368/a05ac7dec76a29428081ea2968c80b3a.jpeg</image>
-				<image>https://photo.toyotasever.ru/Y4K86C2Z2TB950368/00b01805291793992ddedd16cfef5073.jpeg</image>
-				<image>https://photo.toyotasever.ru/Y4K86C2Z2TB950368/6eb9c7621b071191b9d430431d6eea11.jpeg</image>
-				<image>https://photo.toyotasever.ru/Y4K86C2Z2TB950368/dee5e6eb9886d646f81d50502f3bc6e0.jpeg</image>
-				<image>https://photo.toyotasever.ru/Y4K86C2Z2TB950368/759fee314bcd5b0a8b87f88e24589eb1.jpeg</image>
-				<image>https://photo.toyotasever.ru/Y4K86C2Z2TB950368/a42be0e85862545151f441000cb5454a.jpeg</image>
-				<image>https://photo.toyotasever.ru/Y4K86C2Z2TB950368/f6bfe38e78a76c48ec5b25c3a7bf7c37.jpeg</image>
-				<image>https://photo.toyotasever.ru/Y4K86C2Z2TB950368/f284b69710395fbb622adf7052700a9e.jpeg</image>
-				<image>https://photo.toyotasever.ru/Y4K86C2Z2TB950368/70cabdf38d30b962b6f003c84c7866e0.jpeg</image>
-				<image>https://photo.toyotasever.ru/Y4K86C2Z2TB950368/850f111a874528b163d7936d975083de.jpeg</image>
-				<image>https://photo.toyotasever.ru/Y4K86C2Z2TB950368/ed9bec8aeee6c80d71ca51fc40f9fa22.jpeg</image>
-				<image>https://photo.toyotasever.ru/Y4K86C2Z2TB950368/5c63c89926f17597a2174399a6d8448a.jpeg</image>
-				<image>https://photo.toyotasever.ru/Y4K86C2Z2TB950368/118b4b52ddac06fc8c32b0c154a9b225.jpeg</image>
-				<image>https://photo.toyotasever.ru/Y4K86C2Z2TB950368/dd9d1f5817d2987349fc81ebcc8d0250.jpeg</image>
-				<image>https://photo.toyotasever.ru/Y4K86C2Z2TB950368/179d305ef79605c8d031aad4623b661d.jpeg</image>
-				<image>https://photo.toyotasever.ru/Y4K86C2Z2TB950368/d94ee080d1252814cccfb4a9f33d48a5.jpeg</image>
-				<image>https://photo.toyotasever.ru/Y4K86C2Z2TB950368/cdaaee9a908bc22290a5c8222685e17e.jpeg</image>
-				<image>https://photo.toyotasever.ru/Y4K86C2Z2TB950368/d4f26dab0dcea9f2a152edb75efe5b8c.jpeg</image>
-				<image>https://photo.toyotasever.ru/Y4K86C2Z2TB950368/9dd5bbb7eaeafa2a1726a4764ec9f54d.jpeg</image>
-				<image>https://photo.toyotasever.ru/Y4K86C2Z2TB950368/d950ef3e563cc1e41fc8f56ebed14cd5.jpeg</image>
-				<image>https://photo.toyotasever.ru/Y4K86C2Z2TB950368/ab47bb6db03112c04fb01370518674ba.jpeg</image>
-				<image>https://photo.toyotasever.ru/Y4K86C2Z2TB950368/c80219ae83a3a49ae6ce41f1ce2efc48.jpeg</image>
-				<image>https://photo.toyotasever.ru/Y4K86C2Z2TB950368/5f389d55ce5f2fb12dead33df5df268d.jpeg</image>
-				<image>https://photo.toyotasever.ru/Y4K86C2Z2TB950368/bdec02e4d491602e6d7d3eb540661740.jpeg</image>
-				<image>https://photo.toyotasever.ru/Y4K86C2Z2TB950368/762f943c5ab0b8dcb7b9f9e7abb50bb8.jpeg</image>
-				<image>https://photo.toyotasever.ru/Y4K86C2Z2TB950368/e98f0cd25dbe0d88dfd479671dee13c2.jpeg</image>
-				<image>https://photo.toyotasever.ru/Y4K86C2Z2TB950368/3316ef2ca49085e26f67e7f25a392c95.jpeg</image>
-				<image>https://photo.toyotasever.ru/Y4K86C2Z2TB950368/3f1ccc349c7dba72a5d2f5b1174804b2.jpeg</image>
-				<image>https://photo.toyotasever.ru/Y4K86C2Z2TB950368/ad841c4d5334687cbbdc45a092627292.jpeg</image>
-				<image>https://photo.toyotasever.ru/Y4K86C2Z2TB950368/85df0b8c65c7afd84725bbf995a7263d.jpeg</image>
-				<image>https://photo.toyotasever.ru/Y4K86C2Z2TB950368/337078d874125cbf895c72783ae21ef1.jpeg</image>
-				<image>https://photo.toyotasever.ru/Y4K86C2Z2TB950368/91f699709552e815a6a6deb4c777dda2.jpeg</image>
 			</images>
 			<multiposting>
 				<classifieds>autoru,avito</classifieds>
